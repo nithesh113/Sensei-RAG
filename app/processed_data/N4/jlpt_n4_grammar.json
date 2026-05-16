@@ -1,0 +1,739 @@
+[
+    {
+        "japanese": "～し",
+        "reading_1": "V-るし\ni-adj-いし\nna-adjだし\nNだし",
+        "reading_2": "1) Gives a reason\n2) ～し～し strings together two\nsimilar/compounding factors\n3) ～し～し strings together two\nopposing factors",
+        "meaning": "雨も降るし強い風が吹くし、ひどい天気ですね。\nIt rains and strong wind blows, the weather is rough.\n授業があるし、台風も来るし、今日どうしよう。\nI have class today, but a typhoon will come, what should I do?",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～そうです",
+        "reading_1": "V-Stemそうです\ni-adj-Stemそうです\nna-adjそうです",
+        "reading_2": "It seems that ～.\nUsually based on first-hand\ninformation.",
+        "meaning": "今日降らなさそうですね。\nIt seems like it will not rain today. (Probably said while looking at the sky.)\n分からない単語がいっぱいなので、難しそうです。\nIt seems difficult because there are many words I do not know.",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～ようです",
+        "reading_1": "V-るようです\ni-adj-いようです\nna-adjなようです\nNのようです",
+        "reading_2": "It seems that ～.\nCan be based on first-hand\ninformation or hearsay.",
+        "meaning": "午後から降るようですよ。\nIt seems that it will rain this afternoon. (I heard the weather report this morning)",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～らしいです",
+        "reading_1": "V-るらしいです\ni-adj-いらしいです\nna-adjらしいです\nNらしいです",
+        "reading_2": "It seems that ～.\nUsually based on hearsay.",
+        "meaning": "あの店は美味しいらしいですよ。\nThat store seems delicious. (I heard this from someone)",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～てみる",
+        "reading_1": "V-てみる",
+        "reading_2": "Try to ～",
+        "meaning": "明日新しいレストランに行ってみますか？\nWill you try and go to the new restaurant tomorrow?\n先週わさびを初めて食べてみたけど、辛くて好きじゃない。\nI tried to eat wasabi for the first time last week, but it is spicy and I don't like it.",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～なら",
+        "reading_1": "V-るなら\ni-adj-いなら\nna-adjなら\nNなら",
+        "reading_2": "If ～. Often used to express an\nopinion, desire, advice.",
+        "meaning": "日本語が上手になりたいなら、毎日使った方が良いですよ。\nIf you want to become good at Japanese, you should use it everyday.\n中国に行くなら美味しいお茶を買ってほしい。\nIf you will go to China, I want you to buy me some delicious tea.",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "Period of\nTimeにFrequency",
+        "reading_1": "",
+        "reading_2": "～ times a ～",
+        "meaning": "1週間に3回日本語授業があります。\nThere is Japanese class 3 times a week.\n年に1回以上旅行に行きたい。\nI want to go on a trip at least once a year.",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～が欲しい",
+        "reading_1": "Nがほしい",
+        "reading_2": "To want ～",
+        "meaning": "旅行に行く時間が欲しいです。\nI want time to go on a trip.\n新しいiPhoneがほしい。\nI want a new iPhone.",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～がる",
+        "reading_1": "i-adj-Stemがる\nna-adjがる",
+        "reading_2": "Used to convey another person's\nfeelings or desires. These feelings\nor desires are outwardly displayed.",
+        "meaning": "田中さんはいつも自分にはない物がほしがっている。\nTanaka always wants things he does not have.\n彼はピザが食べたがっている。\nHe wants to eat pizza.",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～かもしれない",
+        "reading_1": "",
+        "reading_2": "May/Might ～\nProbably ～",
+        "meaning": "今週の土曜日は仕事になるかもしれない。\nThis week Saturday may become work.\n明日は雨かもしれないですね。\nIt might raing tomorrow.",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～たらどうですか？",
+        "reading_1": "V-たらどうですか",
+        "reading_2": "How about ～?\nMaybe you should ～.",
+        "meaning": "「明日昼に会議があるんですけど。」「昼の前に昼ご飯を食べたらどうですか\n？」\n\"I have a meeting during lunch tomorrow…\" \"Maybe you should eat lunch before\nthe meeting.\"\n持って行ったらどうですか？\nHow about if you take it with you?",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "Number/Timesも",
+        "reading_1": "",
+        "reading_2": "As many/much as ～. Conveys that\nthis is a lot.",
+        "meaning": "昨日の夜3回も起きた。\nI woke up as many as 3 times last night.\n山田君はドーナツを5個も食べたよ。\nYamada ate as many as 5 doughnuts.",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～しか～ない",
+        "reading_1": "～しかV-ない",
+        "reading_2": "Only ～. Implies a that ～ is not\nenough.",
+        "meaning": "財布に1000円しか入っていないから居酒屋に行けないです。\nThere is only 1000 yen in my wallet, so I can't go to the izakaya.\n100個の漢字しか読めないので、N4は難しい。\nI can only read 100 kanji, so the N4 is difficult.",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～ておく",
+        "reading_1": "V-ておく",
+        "reading_2": "To ～ in advance",
+        "meaning": "寝る前に明日着る服を準備しておきます。\nI will prepare the clothes I will wear tomorrow before I sleep.\n人気だからレストランを予約しておいて。\nIt is popular, so make a reservation for the restaurant in advance.",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "V-よう",
+        "reading_1": "",
+        "reading_2": "Plain volitional form of a verb.",
+        "meaning": "映画を見に行こうか？\nShall we go to see a movie?\n疲れたから帰ろう。\nI'm tired so let's go home.",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～てあげる",
+        "reading_1": "V-てあげる",
+        "reading_2": "To ～ (as a favor for someone)",
+        "meaning": "山田さんに作り方を教えてあげます。\nI will teach Mr. Yamada how to make it.\n「クラスに行けなかったからノートを貸してくれる？」「うん、貸してあげる\nよ。」\n\"I couldn't go to class today, so will you lend me your notes?\" \"Yeah, I'll lend\nthem to you.\"",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～てくれる",
+        "reading_1": "V-てくれる",
+        "reading_2": "To ～ (as a favor for me)",
+        "meaning": "美味しかったから作り方を教えてくれますか？\nIt was delicious, so will you teach me how to make it?\n「クラスに行けなかったからノートを貸してくれる？」「うん、貸してあげる\nよ。」\n\"I couldn't go to class today, so will you lend me your notes?\" \"Yeah, I'll lend\nthem to you.\"",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～てもらえる",
+        "reading_1": "V-てもらえる",
+        "reading_2": "To ～ (as a favor for me)",
+        "meaning": "美味しかったから作り方を教えてもらえますか？\nIt was delicious, so will you teach me how to make it?\n「クラスに行けなかったからノートを貸してもらえる？」「うん、貸してあげ\nるよ。」\n\"I couldn't go to class today, so will you lend me your notes?\" \"Yeah, I'll lend\nthem to you.\"",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～てもらう",
+        "reading_1": "V-てもらう",
+        "reading_2": "To have someone ～",
+        "meaning": "ジョンに宿題を見せてもらう。\nI will have John show me his homework.\n会議室を準備してもらっていいですか？\nCan I have you prepare the conference room?",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～て頂ける",
+        "reading_1": "V-て頂ける",
+        "reading_2": "To ～ (as a favor for me) (polite)",
+        "meaning": "この言葉の意味を教えて頂けますか？\nWill you teach me the meaning of this word?\n田中さんのお母さんが弁当を作って頂けました。\nMrs. Tanaka's mother made me a bento.",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～といいです",
+        "reading_1": "V-るといいです\ni-adj-いといいです\nna-adjだといいです\nNだといいです",
+        "reading_2": "I hope ～. It would be nice if ～.\nUsed to express one's desire or\nexpectation.",
+        "meaning": "病気がなおって、元気だといいです。\nIt would be nice if you get well and are healthy.\n今日のライブに人がいっぱい来てくれるといいですね。\nI hope many people come to our live today.",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～てすみません",
+        "reading_1": "V-てすみません",
+        "reading_2": "Sorry for ～. Sorry that I ～.",
+        "meaning": "今日遅れてすみません。\nSorry for being late today.\n早めに伝えなくてすみません。\nSorry that I did not tell you earlier.",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "V-させる",
+        "reading_1": "",
+        "reading_2": "Causitive verb form.\nTo let someone ～. To make\nsomeone ～.",
+        "meaning": "今日体調が悪いので、休ませてください。\nI do not feel well today so please let me have the day off.\n仕事が多いから21時まで働かせた。\nThere was a lot of work, so I made him work until 21:00.",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "V-させられる",
+        "reading_1": "",
+        "reading_2": "To be made to ～. Usually has a\nnegative connotation.",
+        "meaning": "仕事が多いから21時まで働かせられた。\nThere was a lot of work, so I was made to work until 21:00.\n母に勉強させられた。\nI was forced to study by my mother.",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "V-なさい",
+        "reading_1": "",
+        "reading_2": "Do ～.\nGives an order/command.",
+        "meaning": "晩ご飯を全部食べなさい。\nEat all your dinner.\n集中しているから静かにしなさい。\nI am concentrating so be quite.",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～ば",
+        "reading_1": "V-れば\ni-adj-Stemければ\nna-adjであれば\nNであれば",
+        "reading_2": "If ～",
+        "meaning": "薬を飲めば風邪が早く治るよ。\nIf you take medicine, your cold will heal quickly.\n行きたければ、先に宿題をやってください。\nIf you want to go, do your homework first.",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～ても",
+        "reading_1": "V-ても\ni-adjくても\nna-adjでも\nNでも",
+        "reading_2": "Eventhough ～. Although ～.",
+        "meaning": "子供に言っても聞かない。\nEventhough I say it to my child, he does not listen.\n静かな図書館でも集中できないです。\nI cannot concentrate even at the quiet library.",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～たら",
+        "reading_1": "V-たら\ni-adjかったら\nna-adjだったら\nNだったら",
+        "reading_2": "If ～.",
+        "meaning": "値段が高かったら、買いません。\nIf the price is high, I will not buy it.\n日本に行ったら、旅館に泊まりたいです。\nWe want to stay at a ryokan if we go to Japan.",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～なくてもいい",
+        "reading_1": "",
+        "reading_2": "You do not have to ～. It is OK if\nyou do not ～.",
+        "meaning": "今日学校に行かなくてもいい。\nYou do not have to go to school today.\nサービスですから払わなくてもいいです。\nYou do not have to pay because it is free.",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～みたい",
+        "reading_1": "V-るみたい\ni-adj-いみたい\nna-adjみたい\nNみたい",
+        "reading_2": "It seems ～.",
+        "meaning": "明日は晴れるみたいです。\nIt seems tomorrow will be sunny.\n日本語能力試験は難しいみたいですよ。\nThe JLPT seems difficult.",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～てしまう",
+        "reading_1": "V-てしまう",
+        "reading_2": "End up ～.\nConveys that one did something\nregrettably.",
+        "meaning": "怒ったから子供を叱ってしまった。\nI scolded the child because I was angry.\nダイエットしているのにケーキを食べてしまいました。\nI ate cake eventhough I am on a diet.",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～と",
+        "reading_1": "V-ると\ni-adj-いと\nna-adjだと\nNだと",
+        "reading_2": "If ～.\nUsed for habitual actions.",
+        "meaning": "食べ過ぎると太るよ。\nYou'll become fat if you eat too much.\n収入が高くなると税金も高くなる。\nIf your income goes up, your taxes also go up.",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～ながら",
+        "reading_1": "V-Stemながら",
+        "reading_2": "While ～. Used when two actions\noccur at the same time.",
+        "meaning": "音楽を聞きながら日本語を勉強します。\nI study Japanese while listening to music.\nジョンはアイスクリームを食べながら歩いています。\nJon is walking while eating ice cream.",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "V-れば良かった",
+        "reading_1": "V-れば良かった",
+        "reading_2": "I should have ～. I Wish I had ～.",
+        "meaning": "難しいテストだったから先週勉強すれば良かった。\nThe test was difficult, so I should have studied last week.\n買えば良かった。\nI wish I had bought it.",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～てくれてありがと\nう",
+        "reading_1": "V-てくれてありがとう",
+        "reading_2": "Thank you for ～",
+        "meaning": "引っ越しを手伝ってくれてありがとう。\nThank you for helping me move.\n日本語を直してくれてありがとうございます。\nThank you for fixing my Japanese.",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～て良かった",
+        "reading_1": "V-て良かった",
+        "reading_2": "I am glad I could ～. It was good to\n～.",
+        "meaning": "面白い本を読んで良かったです。\nIt was good to read the interesting book.\n長く会っていない友達としゃべって良かった。\nI am glad I talked with my friend who I have not met in a long time.",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～はずです",
+        "reading_1": "V-るはず\ni-adj-いはず\nna-adjなはず\nNなはず",
+        "reading_2": "Should be ～. Should have ～.",
+        "meaning": "皆が会議に参加するはずです。\nEveryone should participate in the conference.\n美味しいレストランなはずだったのに、まあまあでした。\nIt was supposed to be a delicious restaurant, but it was so-so.",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～ないで",
+        "reading_1": "V-ないで",
+        "reading_2": "Please do not ～.\nPlain form of ～ないでください。",
+        "meaning": "まだ読んでいるから本を片付けないで。\nI'm still reading, so please don't put away the book.\n明日お客さんが来るので、遅れないでね。\nDo not be late tomorrow because the customer will come.",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～かどうか",
+        "reading_1": "Vかどうか\ni-adj-いかどうか\nna-adjかどうか\nNかどうか",
+        "reading_2": "Whether or not ～, If ～ or not",
+        "meaning": "明日山田さんが来るかどうか分かりますか？\nDo you know if Mrs. Yamada is coming tomorrow or not?\nあの店が開いているかどうか聞いてくれますか？\nCan you ask if that store is open or not?",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～という",
+        "reading_1": "～というN",
+        "reading_2": "Modifying phrase meaning \"called\n～\", \"the so called ～\"",
+        "meaning": "ワンピースという漫画が好きです。\nI like the manga called One Piece.\nナンというインドのパンが有名です。\nIndian bread called naan is famouse.",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "Vやすい",
+        "reading_1": "V-Stemやすい",
+        "reading_2": "Easy to ～",
+        "meaning": "このパンが柔らかくて食べやすいです。\nThis bread is soft and easy to eat.\nあの先生のしゃべり方が分かりやすいです。\nThat teacher's way of speaking is easy to understand.",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "Vにくい",
+        "reading_1": "V-Stemにくい",
+        "reading_2": "Difficult to ～",
+        "meaning": "このパンが硬くて食べにくいです。\nThis bread is hard and difficult to eat.\nあの人の話し方は早くて分かりにくいです。\nThat person's way of talking is fast and difficult to understand.",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～える",
+        "reading_1": "V-える",
+        "reading_2": "Potential form of a verb.",
+        "meaning": "食べ物じゃないので食べられません。\nIt is not food, so you cannot eat it.\nこの椅子が重くて運べません。\nI can't carry this chair because it is heavey.",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "（～に）～られる",
+        "reading_1": "（Personに）V-られる",
+        "reading_2": "Passive form of a verb.",
+        "meaning": "ケーキが誰かに食べられました。\nThe cake was eaten by someone.\nここにあった椅子が運ばれました。\nThe chair that was here was carried away.",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～てある",
+        "reading_1": "V-てある",
+        "reading_2": "～ has been done.",
+        "meaning": "説明書に書いてあることを注意してください。\nPlease be careful of the things that have been written in the directions.\n野菜が切ってあるから焼くだけだよ。\nThe vegetables have already been cut so you only fry them.",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～ている間に",
+        "reading_1": "V-ている間に",
+        "reading_2": "While ～.",
+        "meaning": "寝ている間に雪が降りました。\nSnow fell while I was sleeping.\n話している間に携帯がなった。\nMy phone rang while I was talking.",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～てほしい",
+        "reading_1": "（Personに）V-てほしい",
+        "reading_2": "I want (Person) to ～.",
+        "meaning": "田中さんにもっと練習してほしいです。\nI want Mr. Tanaka to practice more.\nハワイに行ったらサーフィンしてほしい。\nI want you to go surfing if you go to Hawaii.",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "のに",
+        "reading_1": "",
+        "reading_2": "although, eventhough, but",
+        "meaning": "行きたいのに仕事がある。\nAlthough I want to go, I have work.\n眠いのにレポートを書かないといけない。\nAlthough I am sleepy, I must write the report.",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～のような",
+        "reading_1": "～のようなN",
+        "reading_2": "As if ～. Like ～.\nThis is a modifier for a noun.",
+        "meaning": "叱ると母のような声です。\nWhen you scold me, you sound like my mother.\n彼はくまのような強さがあります。\nHe has strength like a bear.",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～のように",
+        "reading_1": "",
+        "reading_2": "As if ～. Like ～.\nThis is an adverbial phrase.",
+        "meaning": "母のように叱らないでください。\nPlease do not scold me like my mother.\nのりのようにねばねばしている。\nIt is sticky like glue.",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～ことにする",
+        "reading_1": "",
+        "reading_2": "To decide to ～",
+        "meaning": "今度の休みに旅行に行くことにしました。\nI decided to go on vacation during the next holiday.\n前失敗したから今回毎日勉強することにした。\nSince I failed before, I decided to study everyday this time.",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～ことになる",
+        "reading_1": "",
+        "reading_2": "It has been decided that ～.\nSomething was determined outside\nof one's own power.",
+        "meaning": "来月から大阪で働くことになりました。\nIt has been decided that I will work in Osaka from next month.",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～方",
+        "reading_1": "V-Stem方",
+        "reading_2": "Way of ～, How to ～",
+        "meaning": "料理の作り方を教えてくれますか？\nWould you teach me how to make this dish?\nこの漢字の書き方が分かりません。\nI do not know the way of writing this kanji.",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～ことができる",
+        "reading_1": "",
+        "reading_2": "Able to ～, Can ～",
+        "meaning": "山本さんはマラソンを走ることができますよ。\nMrs. Yamamoto can run a marathon.\nピザを作ることができますか？\nAre you able to make a pizza?",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～て\n（～てください）",
+        "reading_1": "V-て",
+        "reading_2": "Please ～. This is a request for\nsomeone to do something.\nPlain form of ～てください",
+        "meaning": "寒いからドアを閉めて。\nIt is cold so close the door.\n財布を忘れたんだけど、お金を貸して。\nI forgot my wallet; lend me some money.",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～なければなりませ\nん\n～なければいけませ\nん",
+        "reading_1": "",
+        "reading_2": "Must (be) ～.",
+        "meaning": "全員が会議に行かなければなりません。\nEveyrone must go to the meeting.\n金曜日までに宿題を出さなければいけません。\nYou must turn in your homework by Friday.",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～ことがある",
+        "reading_1": "V-たことがある",
+        "reading_2": "have (the experience of) ～, have ～\nbefore",
+        "meaning": "日本に行ったことがありますか？\nHave you gone to Japan before?\nこの曲を聞いたことがある？\nHave you heard this song before?",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～より～",
+        "reading_1": "",
+        "reading_2": "More ～ than ～",
+        "meaning": "静岡は東京より小さいです。\nShizuoka is smaller than Tokyo.\n私はトムより強いです。\nI am stronger than Tom.",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～か分かります",
+        "reading_1": "Question-\nPhraseか分かります\nQuestion-Phrase must\ncontain a question word\nsuch as\nだれ、どんな、どこ\nCan also be used with\nverbs such as\n<ruby>聞<rt>き</rt></ruby\n>く、<ruby>言<rt>い</rt><\n/ruby>う、<ruby>知<rt>し\n</rt></ruby>る",
+        "reading_2": "か normalized the preceeding\nquestion phrase into a noun.",
+        "meaning": "店がどこにあるか分かりますか？\nDo you know where the store is?\nどんな服を着ればいいか聞きましたか？\nDid you hear what kind of clothes we should wear?",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～こと\n～の",
+        "reading_1": "",
+        "reading_2": "こと and の normalize the\npreceeding phrase so that it is a\nnoun.",
+        "meaning": "歩くのが好きです。\nI like to walk.\n遠いから家から学校まで歩くことは時間がかかります。\nWalking from my house to school takes time because it is far.",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～がする",
+        "reading_1": "Nがする",
+        "reading_2": "Expresses that the speaker can\nperceive ～.",
+        "meaning": "このカレーははちみつの味がします。\nThis curry has the taste of honey.\nピアノの音がします。\nI can hear the sound of a piano.",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～んじゃないですか\n？\n～んではないですか\n？",
+        "reading_1": "",
+        "reading_2": "I think ～. Isn't ～?\nThis is used to express the\nspeaker's opinion.",
+        "meaning": "全部分かっているからもう勉強しなくていいんじゃない？\nYou already know everything, so I think you don't need to study anymore.\n誰も来なければ、帰っていいんじゃないですか？\nIf no one comes I think you can go home.",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～と聞いた\n～って聞いた",
+        "reading_1": "Can be used with verbs\nsuch as\n聞く、言う、伝える",
+        "reading_2": "I heard that ～",
+        "meaning": "来月試験があると聞きました。\nI heard that there will be a test next month.\n駅で待ってくださいって言われた。\nI was told to wait at the station.",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～ようになる",
+        "reading_1": "",
+        "reading_2": "To become such that ～, to reach\nthe point that ～",
+        "meaning": "日本語のニュースが分かるようになりました。\nI have reached the point that I can understand Japanese news.\n頑張ったからギターを弾けるようになった。\nI have become able to play guitar because I tried hard.",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～さ",
+        "reading_1": "i-adj-Stemさ\nna-adjさ",
+        "reading_2": "～ness, degree of ～",
+        "meaning": "女性の強さ\nstrength of a woman",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～始める",
+        "reading_1": "V-Stem始める",
+        "reading_2": "To start to ～, to begin to ～",
+        "meaning": "来週から運動し始める予定です。\nI plan to start exercising from next week.\nまだ皆が来ていないのに遅いから食べ始めましょう。\nEventhough everyone has not come yet, let's start to eat because it is late.",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～続ける",
+        "reading_1": "V-Stem続ける",
+        "reading_2": "To continue to ～",
+        "meaning": "面白くないのにこの本を最後まで読み続けます。\nAlthough it is not interesting, I will continue reading this book until the end.",
+        "examples": "",
+        "metadata": {
+            "level": "N4",
+            "category": "grammar"
+        }
+    }
+]

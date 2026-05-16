@@ -1,0 +1,15 @@
+[project]
+name = "sensei-rag"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "chromadb>=1.5.9",
+    "fastapi>=0.136.1",
+    "ollama>=0.6.2",
+    "onnxruntime-gpu>=1.26.0",
+    "pandas>=3.0.2",
+    "pdfplumber>=0.11.9",
+    "uvicorn>=0.46.0",
+]

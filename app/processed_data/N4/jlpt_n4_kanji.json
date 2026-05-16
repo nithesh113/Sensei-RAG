@@ -1,0 +1,2235 @@
+[
+    {
+        "japanese": "不",
+        "reading_1": "フ、ブ",
+        "reading_2": "",
+        "meaning": "non-; negative; bad",
+        "examples": "不便 (ふべん) inconvenience",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "世",
+        "reading_1": "セ、セイ、ソウ",
+        "reading_2": "よ",
+        "meaning": "generation; public; society; world",
+        "examples": "世界 (せかい) world\n世話 (せわ) looking after",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "主",
+        "reading_1": "シュ、シュウ、ス",
+        "reading_2": "おも、ぬし",
+        "meaning": "chief; lord; main thing; master; principal",
+        "examples": "ご主人 (ごしゅじん) (hon) your husband",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "乗",
+        "reading_1": "ショウ、ジョウ",
+        "reading_2": "の・せる、の・る",
+        "meaning": "board; ride; counter for vehicles;\nmultiplication; power",
+        "examples": "乗り換える (のりかえる) to transfer/change (bus, train)\n乗り物 (のりもの) vehicle\n乗る (のる) to get on (train, plane, bus, ship, etc.); to ride; to board",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "事",
+        "reading_1": "ジ",
+        "reading_2": "こと",
+        "meaning": "business; fact; matter; possibly; reason;\nthing",
+        "examples": "事務所 (じむしょ) office\n事故 (じこ) accident; incident; trouble\n仕事 (しごと) work; job; business\n返事 (へんじ) reply; response",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "京",
+        "reading_1": "キョウ",
+        "reading_2": "みやこ",
+        "meaning": "capital",
+        "examples": "京都 (きょうと) Kyoto",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "仕",
+        "reading_1": "シ、ジ",
+        "reading_2": "つか・える",
+        "meaning": "attend; doing; official; serve",
+        "examples": "仕事 (しごと) work; job; business\n仕方 (しかた) way; method; means",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "代",
+        "reading_1": "タイ、ダイ",
+        "reading_2": "かわ・る、か・え\nる",
+        "meaning": "change; replace; substitute; convert;\ncounter for decades of ages; fee;\ngeneration; period",
+        "examples": "代わり (かわり) substitute; replacement\n時代 (じだい) period; era; times",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "以",
+        "reading_1": "イ",
+        "reading_2": "",
+        "meaning": "because; by means of; compared with",
+        "examples": "以上 (いじょう) more than (or equal to); at least\n以下 (いか) less than (or equal to); below\n以内 (いない) within; up to; less than\n以外 (いがい) with the exception of; other than",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "会",
+        "reading_1": "エ、カイ",
+        "reading_2": "あ・う、あ・わせ\nる、あつ・まる",
+        "meaning": "association; interview; join; meet;\nmeeting; party",
+        "examples": "会う (あう) to meet\n会場 (かいじょう) assembly hall; venue\n会社 (かいしゃ) company\n会議 (かいぎ) meeting; conference",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "低",
+        "reading_1": "テイ",
+        "reading_2": "ひく・い、ひく・\nまる、ひく・める",
+        "meaning": "humble; lower; short",
+        "examples": "低い (ひくい) low (rank, volumn, etc.) | short (height); low (position)",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "住",
+        "reading_1": "ジュウ、チュウ、\nヂュウ",
+        "reading_2": "す・まう、す・む",
+        "meaning": "live; reside",
+        "examples": "住む (すむ) to live; to reside; to inhabit\n住所 (じゅうしょ) address (e.g. of house)",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "体",
+        "reading_1": "タイ、テイ",
+        "reading_2": "かたち、からだ",
+        "meaning": "body; object; substance",
+        "examples": "体 (からだ) body\n大体 (だいたい) generally; approximately",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "作",
+        "reading_1": "サ、サク",
+        "reading_2": "つく・り、つく・\nる",
+        "meaning": "build; make; prepare; production",
+        "examples": "作る (つくる) to make; to produce; to manufacture\n作文 (さくぶん) writing; composition",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "使",
+        "reading_1": "シ",
+        "reading_2": "つか・い、つか・\nう",
+        "meaning": "ambassador; use",
+        "examples": "使う (つかう) to use\n大使館 (たいしかん) embassy",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "便",
+        "reading_1": "ビン、ベン",
+        "reading_2": "たよ・り",
+        "meaning": "convenience; facility; feces; letter",
+        "examples": "不便 (ふべん) inconvenience\n便利 (べんり) convenient; handy; useful\n郵便局 (ゆうびんきょく) post office",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "借",
+        "reading_1": "シャク",
+        "reading_2": "か・りる",
+        "meaning": "borrow; rent",
+        "examples": "借りる (かりる) to borrow; to have a loan | to rent",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "働",
+        "reading_1": "ドウ",
+        "reading_2": "はたら・く",
+        "meaning": "work",
+        "examples": "働く (はたらく) to work; to labor",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "元",
+        "reading_1": "ガン、ゲン",
+        "reading_2": "もと",
+        "meaning": "beginning; origin; former time",
+        "examples": "元気 (げんき) healthy; well; lively",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "兄",
+        "reading_1": "キョウ",
+        "reading_2": "あに",
+        "meaning": "elder brother",
+        "examples": "お兄さん (おにいさん) older brother\n兄 (あに) (hum) older brother\n兄弟 (きょうだい) siblings; brothers and sisters",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "光",
+        "reading_1": "コウ",
+        "reading_2": "ひか・る",
+        "meaning": "light; ray",
+        "examples": "光 (ひかり) light; illumination\n光る (ひかる) to shine; to glitter",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "公",
+        "reading_1": "ク、コウ",
+        "reading_2": "おおやけ",
+        "meaning": "governmental; public",
+        "examples": "公務員 (こうむいん) government worker\n公園 (こうえん) park",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "写",
+        "reading_1": "シャ、ジャ",
+        "reading_2": "うつ・す、うつ・\nる",
+        "meaning": "copy",
+        "examples": "写す (うつす) to copy; to transcribe; to photograph\n写真 (しゃしん) photograph; photo; picture",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "冬",
+        "reading_1": "トウ",
+        "reading_2": "ふゆ",
+        "meaning": "winter",
+        "examples": "冬 (ふゆ) winter",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "切",
+        "reading_1": "サイ、セツ",
+        "reading_2": "き・る、き・れる",
+        "meaning": "be sharp; cut",
+        "examples": "切る (きる) to cut | to turn off (e.g. the light)\n切手 (きって) stamp (postage)\n切符 (きっぷ) ticket\n大切 (たいせつ) important; necessary\n親切 (しんせつ) kindness; gentleness",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "別",
+        "reading_1": "ベツ",
+        "reading_2": "わか・れる、わ・\nける",
+        "meaning": "branch off; fork; separate",
+        "examples": "別 (べつ) different; another; separate\n別れる (わかれる) to part from; to break up\n特別 (とくべつ) special",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "力",
+        "reading_1": "リイ、リキ、リョ\nク",
+        "reading_2": "ちから",
+        "meaning": "power; strength",
+        "examples": "力 (ちから) strength; power; skill",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "勉",
+        "reading_1": "ベン",
+        "reading_2": "つと・める",
+        "meaning": "diligent; make effort; strive",
+        "examples": "勉強 (べんきょう) study",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "動",
+        "reading_1": "ドウ",
+        "reading_2": "うご・かす、うご\n・く",
+        "meaning": "change; confusion; motion; move;\nshake; shift",
+        "examples": "動く (うごく) to move\n動物 (どうぶつ) animal\n動物園 (どうぶつえん) zoo\n自動車 (じどうしゃ) automobile\n運動 (うんどう) exercise; physical training",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "区",
+        "reading_1": "ク、コウ",
+        "reading_2": "",
+        "meaning": "district; ward",
+        "examples": "～区 (～く) ～ district\n渋谷区 (しぶやく) (district of) Shibuya",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "医",
+        "reading_1": "イ",
+        "reading_2": "い・する、い・や\nす",
+        "meaning": "doctor; medicine",
+        "examples": "医学 (いがく) medical science; medicine\n医者 (いしゃ) doctor\n歯医者 (はいしゃ) dentist",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "去",
+        "reading_1": "キョ、コ",
+        "reading_2": "さ・る",
+        "meaning": "eliminate; leave; past; quit",
+        "examples": "去年 (きょねん) last year",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "口",
+        "reading_1": "ク、コウ",
+        "reading_2": "くち",
+        "meaning": "mouth",
+        "examples": "人口 (じんこう) population\n入口 (いりぐち) entrance; entry\n出口 (でぐち) exit\n口 (くち) mouth | opening; hole",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "古",
+        "reading_1": "コ",
+        "reading_2": "ふる・い",
+        "meaning": "old",
+        "examples": "古い (ふるい) old (not person); aged; stale",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "台",
+        "reading_1": "タイ、ダイ",
+        "reading_2": "つかさ",
+        "meaning": "a stand; counter for machines and\nvehicles",
+        "examples": "台所 (だいどころ) kitchen\n台風 (たいふう) typhoon; hurricane\n～台 (～だい) counter for large objects (esp. devices such as refrigerators,\ncars)",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "合",
+        "reading_1": "カッ、ガッ、ゴウ",
+        "reading_2": "あ・う、あ・わせ\nる",
+        "meaning": "fit; join",
+        "examples": "場合 (ばあい) case; situation\n試合 (しあい) match; game\n都合 (つごう) circumstances; condition | arrangement\n間に合う (まにあう) to be in time for",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "同",
+        "reading_1": "ドウ",
+        "reading_2": "おな・じ",
+        "meaning": "agree; equal; same",
+        "examples": "同じ (おなじ) same; identical; equivalent",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "品",
+        "reading_1": "ヒン",
+        "reading_2": "しな",
+        "meaning": "goods; refinement",
+        "examples": "品物 (しなもの) goods; article\n食料品 (しょくりょうひん) foodstuff; groceries",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "員",
+        "reading_1": "イン",
+        "reading_2": "",
+        "meaning": "employee; member",
+        "examples": "会社員 (かいしゃいん) company employee\n公務員 (こうむいん) government worker\n店員 (てんいん) clerk; salesperson\n～員 (～いん) member of ～",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "問",
+        "reading_1": "モン",
+        "reading_2": "と・う",
+        "meaning": "ask; problem; question",
+        "examples": "問題 (もんだい) question (e.g. on a test); problem\n質問 (しつもん) question; inquiry",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "回",
+        "reading_1": "カイ",
+        "reading_2": "まわ・す、まわ・\nる",
+        "meaning": "～ times; revolve",
+        "examples": "回る (まわる) to turn; to revolve; to go around\n～回 (～かい) counter for number of times",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "図",
+        "reading_1": "ズ、ト",
+        "reading_2": "はか・る",
+        "meaning": "map; plan",
+        "examples": "図書館 (としょかん) library\n地図 (ちず) map",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "地",
+        "reading_1": "ジ、チ",
+        "reading_2": "",
+        "meaning": "earth; ground",
+        "examples": "地下鉄 (ちかてつ) subway\n地図 (ちず) map\n地理 (ちり) geography\n地震 (じしん) earthquake",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "堂",
+        "reading_1": "ドウ",
+        "reading_2": "",
+        "meaning": "hall",
+        "examples": "講堂 (こうどう) auditorium; lecture hall\n食堂 (しょくどう) cafeteria",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "場",
+        "reading_1": "ジョウ",
+        "reading_2": "ば",
+        "meaning": "location; place",
+        "examples": "会場 (かいじょう) assembly hall; venue\n場合 (ばあい) case; situation\n場所 (ばしょ) place; location\n工場 (こうじょう、こうば) factory; plant; mill; workshop\n駐車場 (ちゅうしゃじょう) parking lot",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "声",
+        "reading_1": "ショウ、セイ",
+        "reading_2": "こえ",
+        "meaning": "voice",
+        "examples": "声 (こえ) voice",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "売",
+        "reading_1": "バイ",
+        "reading_2": "う・る、う・れる",
+        "meaning": "sell",
+        "examples": "売り場 (うりば) place where things are sold (sales counter, corner, etc.)\n売る (うる) to sell",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "夏",
+        "reading_1": "カ、ガ",
+        "reading_2": "なつ",
+        "meaning": "summer",
+        "examples": "夏 (なつ) summer\n夏休み (なつやすみ) summer vacation",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "夕",
+        "reading_1": "",
+        "reading_2": "ゆう",
+        "meaning": "evening",
+        "examples": "夕方 (ゆうがた) evening; dusk\n夕飯 (ゆうめし、ゆうはん) evening meal",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "多",
+        "reading_1": "タ",
+        "reading_2": "おお・い",
+        "meaning": "frequent; many",
+        "examples": "多い (おおい) many; a lot | large quantity\n多分 (たぶん) perhaps; probably",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "夜",
+        "reading_1": "ヤ",
+        "reading_2": "よ、よる",
+        "meaning": "evening",
+        "examples": "今夜 (こんや) this evening; tonight\n夜 (よる) evening; night\n昨夜 (ゆうべ) last night",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "太",
+        "reading_1": "タ、タイ",
+        "reading_2": "ふと・い、ふと・\nる",
+        "meaning": "plump; thick",
+        "examples": "太い (ふとい) fat; thick | deep (of a voice)\n太る (ふとる) to become fat",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "好",
+        "reading_1": "コウ",
+        "reading_2": "この・む、す・く",
+        "meaning": "fond; pleasing",
+        "examples": "大好き (だいすき) loveable; like very much\n好き (すき) like; likable",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "妹",
+        "reading_1": "マイ",
+        "reading_2": "いもうと",
+        "meaning": "younger sister",
+        "examples": "妹 (いもうと) (hum) younger sister",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "姉",
+        "reading_1": "シ",
+        "reading_2": "あね",
+        "meaning": "elder sister",
+        "examples": "お姉さん (おねえさん) elder sister\n姉 (あね) (hum) older sister",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "始",
+        "reading_1": "シ",
+        "reading_2": "はじ・まる、はじ\n・める",
+        "meaning": "begin",
+        "examples": "始まる (はじまる) to begin; to start\n始める (はじめる) to start; to begin",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "字",
+        "reading_1": "ジ",
+        "reading_2": "あざ",
+        "meaning": "character; letter",
+        "examples": "字 (じ) character; letter | hand-writing\n字引き (じびき) dictionary\n漢字 (かんじ) Chinese characters; kanji",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "安",
+        "reading_1": "アン",
+        "reading_2": "やす・い、やす・\nまる",
+        "meaning": "cheap; peaceful; relaxed",
+        "examples": "安い (やすい) cheap; inexpensive\n安全 (あんぜん) safety; security\n安心 (あんしん) relief; peace of mind",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "室",
+        "reading_1": "シツ",
+        "reading_2": "",
+        "meaning": "chamber; room",
+        "examples": "会議室 (かいぎしつ) conference room\n教室 (きょうしつ) classroom\n研究室 (けんきゅうしつ) laboratory",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "家",
+        "reading_1": "カ、ケ",
+        "reading_2": "いえ、うち、や",
+        "meaning": "family; home; expert; professional",
+        "examples": "家 (いえ、うち) house; residence; dwelling\n家内 (かない) (hum) wife | one's family\n家庭 (かてい) household; family\n家族 (かぞく) family; members of a family",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "寒",
+        "reading_1": "カン",
+        "reading_2": "さむ・い",
+        "meaning": "cold",
+        "examples": "寒い (さむい) cold (e.g. weather)",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "少",
+        "reading_1": "ショウ",
+        "reading_2": "すく・ない、すこ\n・し",
+        "meaning": "few",
+        "examples": "少し (すこし) small quantity; little; few\n少ない (すくない) few; a little",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "屋",
+        "reading_1": "オク",
+        "reading_2": "や",
+        "meaning": "house; roof; shop",
+        "examples": "八百屋 (やおや) greengrocer\n屋上 (おくじょう) rooftop\n部屋 (へや) room",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "工",
+        "reading_1": "ク、コウ",
+        "reading_2": "",
+        "meaning": "construction; craft; katakana e radical\n(no. 48)",
+        "examples": "工場 (こうじょう、こうば) factory; plant; mill; workshop\n工業 (こうぎょう) industry; industrial",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "市",
+        "reading_1": "シ",
+        "reading_2": "いち",
+        "meaning": "city; market",
+        "examples": "市 (し) city\n市民 (しみん) city resident; townspeople",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "帰",
+        "reading_1": "キ",
+        "reading_2": "かえ・る",
+        "meaning": "come home",
+        "examples": "帰り (かえり) return; coming back\n帰る (かえる) to return; to come home",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "広",
+        "reading_1": "コウ",
+        "reading_2": "ひろ・い、ひろ・\nがる、ひろ・げる\n、ひろ・まる、ひ\nろ・める",
+        "meaning": "wide",
+        "examples": "広い (ひろい) spacious; wide",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "店",
+        "reading_1": "テン",
+        "reading_2": "みせ",
+        "meaning": "shop; store",
+        "examples": "喫茶店 (きっさてん) coffee shop; cafe\n店 (みせ) store; shop\n店員 (てんいん) clerk; salesperson",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "度",
+        "reading_1": "タク、ド",
+        "reading_2": "たび",
+        "meaning": "degrees; occurrence; time",
+        "examples": "もう一度 (もういちど) once more; again\n一度 (いちど) once\n今度 (こんど) next time; another time\n支度 (したく) preparation; arrangements\n～度 (～ど) counter for number of times",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "建",
+        "reading_1": "ケン",
+        "reading_2": "た・つ、た・てる",
+        "meaning": "build",
+        "examples": "建てる (たてる) to build; to construct\n建物 (たてもの) building\n～階建て (～かいだて) ～-storied building",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "引",
+        "reading_1": "イン",
+        "reading_2": "ひ・く、ひ・ける",
+        "meaning": "pull",
+        "examples": "字引き (じびき) dictionary\n引き出し (ひきだし) drawer\n引き出す (ひきだす) to pull out; to bring out; to withdraw\n引く (ひく) to pull\n引っ越す (ひっこす) to move; to change residence",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "弟",
+        "reading_1": "ダイ",
+        "reading_2": "おとうと",
+        "meaning": "younger brother",
+        "examples": "兄弟 (きょうだい) siblings; brothers and sisters\n弟 (おとうと) (hum) younger brother",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "弱",
+        "reading_1": "ジャク",
+        "reading_2": "よわ・い、よわ・\nまる、よわ・める",
+        "meaning": "frail; weak",
+        "examples": "弱い (よわい) weak; frail",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "強",
+        "reading_1": "キョウ、ゴウ",
+        "reading_2": "つよ・い、つよ・\nまる、つよ・める",
+        "meaning": "strong",
+        "examples": "勉強 (べんきょう) study\n強い (つよい) strong; powerful",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "待",
+        "reading_1": "タイ",
+        "reading_2": "ま・つ",
+        "meaning": "depend on; wait",
+        "examples": "待つ (まつ) to wait\n招待 (しょうたい) invitation",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "心",
+        "reading_1": "シン",
+        "reading_2": "こころ",
+        "meaning": "heart; mind; spirit",
+        "examples": "心 (こころ) mind; heart; spirit\n安心 (あんしん) relief; peace of mind\n心配 (しんぱい) worry; concern\n熱心 (ねっしん) zeal; enthusiasm",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "思",
+        "reading_1": "シ",
+        "reading_2": "おも・う",
+        "meaning": "think",
+        "examples": "思い出す (おもいだす) to recall; to remember\n思う (おもう) to think",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "急",
+        "reading_1": "キュウ",
+        "reading_2": "いそ・ぎ、いそ・\nぐ",
+        "meaning": "emergency; hurry",
+        "examples": "急ぐ (いそぐ) to hurry; to rush\n急行 (きゅうこう) express (train)\n特急 (とっきゅう) limited express (train, faster than an express)",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "悪",
+        "reading_1": "アク",
+        "reading_2": "わる・い",
+        "meaning": "bad; evil",
+        "examples": "悪い (わるい) bad; poor; inferior | evil; sinful",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "意",
+        "reading_1": "イ",
+        "reading_2": "",
+        "meaning": "care; desire; thought",
+        "examples": "意味 (いみ) meaning\n意見 (いけん) opinion\n注意 (ちゅうい) caution; attention; warning\n用意 (ようい) preparation; arrangements",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "所",
+        "reading_1": "ショ",
+        "reading_2": "ところ、どころ",
+        "meaning": "extent; place",
+        "examples": "事務所 (じむしょ) office\n住所 (じゅうしょ) address (e.g. of house)\n台所 (だいどころ) kitchen\n場所 (ばしょ) place; location\n近所 (きんじょ) neighborhood",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "手",
+        "reading_1": "シュ、ズ",
+        "reading_2": "て",
+        "meaning": "hand",
+        "examples": "お手洗い (おてあらい) toilet; restroom\n上手 (じょうず) skillful; proficient; good (at)\n手 (て) hand; arm\n手伝う (てつだう) to help; to assist\n手紙 (てがみ) letter",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "持",
+        "reading_1": "ジ",
+        "reading_2": "も・つ、も・てる",
+        "meaning": "have; hold",
+        "examples": "持つ (もつ) to hold | to possess; to have\n気持ち (きもち) feeling; sensation; mood\n金持ち (かねもち) rich person",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "教",
+        "reading_1": "キョウ",
+        "reading_2": "おし・える、おそ\n・わる",
+        "meaning": "doctrine; faith; teach",
+        "examples": "教える (おしえる) to teach; to instruct\n教会 (きょうかい) church\n教室 (きょうしつ) classroom\n教育 (きょういく) education; schooling; training",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "文",
+        "reading_1": "ブン、モン",
+        "reading_2": "あや、ふみ",
+        "meaning": "art; decoration; literature",
+        "examples": "作文 (さくぶん) writing; composition\n文化 (ぶんか) culture\n文学 (ぶんがく) literature\n文法 (ぶんぽう) grammar\n文章 (ぶんしょう) writing; composition | sentence",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "料",
+        "reading_1": "リョウ",
+        "reading_2": "",
+        "meaning": "fee; materials",
+        "examples": "料理 (りょうり) cooking; cuisine\n食料品 (しょくりょうひん) foodstuff; groceries",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "新",
+        "reading_1": "シン",
+        "reading_2": "あたら・しい、あ\nら・た",
+        "meaning": "new",
+        "examples": "新しい (あたらしい) new\n新聞 (しんぶん) newspaper\n新聞社 (しんぶんしゃ) newspaper company",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "方",
+        "reading_1": "ホウ",
+        "reading_2": "かた",
+        "meaning": "alternative; person",
+        "examples": "両方 (りょうほう) both; both sides\n仕方 (しかた) way; method; means\n夕方 (ゆうがた) evening; dusk\n方 (かた) (hon) person",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "旅",
+        "reading_1": "リョ",
+        "reading_2": "たび",
+        "meaning": "travel; trip",
+        "examples": "旅行 (りょこう) trip\n旅館 (りょかん) Japanese-style lodging",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "族",
+        "reading_1": "ゾク",
+        "reading_2": "",
+        "meaning": "family; tribe",
+        "examples": "家族 (かぞく) family; members of a family",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "早",
+        "reading_1": "サッ、ソウ",
+        "reading_2": "はや・い、はや・\nまる、はや・める",
+        "meaning": "early; fast",
+        "examples": "早い (はやい) early; fast; quick",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "明",
+        "reading_1": "ミョウ、メイ",
+        "reading_2": "あか・るい、あき\n・らか、あ・かり",
+        "meaning": "bright; light",
+        "examples": "明るい (あかるい) bright; colourful\n明日 (あした) tomorrow\n明日 (あした、あす) tomorrow\n説明 (せつめい) explanation; exposition",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "映",
+        "reading_1": "エイ",
+        "reading_2": "うつ・す、うつ・\nる、は・える",
+        "meaning": "projection; reflection",
+        "examples": "映画 (えいが) movie; film\n映画館 (えいがかん) movie theatre",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "春",
+        "reading_1": "シュン",
+        "reading_2": "はる",
+        "meaning": "springtime",
+        "examples": "春 (はる) spring",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "昼",
+        "reading_1": "チュウ",
+        "reading_2": "ひる",
+        "meaning": "daytime; noon",
+        "examples": "昼 (ひる) noon\n昼休み (ひるやすみ) lunch (noon) break;\n昼御飯 (ひるごはん) lunch\n昼間 (ひるま) daytime; during the day",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "暑",
+        "reading_1": "ショ",
+        "reading_2": "あつ・い",
+        "meaning": "hot; sultry",
+        "examples": "暑い (あつい) hot (weather, etc.); warm",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "暗",
+        "reading_1": "アン",
+        "reading_2": "くら・い、くら・\nむ、くれ・る",
+        "meaning": "darkness; grow dark",
+        "examples": "暗い (くらい) dark; gloomy",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "曜",
+        "reading_1": "ヨウ",
+        "reading_2": "",
+        "meaning": "weekday",
+        "examples": "土曜日 (どようび) Saturday\n日曜日 (にちようび) Sunday\n月曜日 (げつようび) Monday",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "有",
+        "reading_1": "ユウ",
+        "reading_2": "あ・る",
+        "meaning": "exist; happen; possess",
+        "examples": "有名 (ゆうめい) famous",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "服",
+        "reading_1": "フク",
+        "reading_2": "",
+        "meaning": "clothing",
+        "examples": "服 (ふく) clothes\n洋服 (ようふく) Western-style clothes",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "朝",
+        "reading_1": "チョウ",
+        "reading_2": "あさ",
+        "meaning": "morning; dynasty; period",
+        "examples": "今朝 (けさ) this morning\n朝 (あさ) morning\n朝御飯 (あさごはん) breakfast\n毎朝 (まいあさ) every morning",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "村",
+        "reading_1": "ソン",
+        "reading_2": "むら",
+        "meaning": "town; village",
+        "examples": "村 (むら) village",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "林",
+        "reading_1": "リン",
+        "reading_2": "はやし",
+        "meaning": "forest; grove",
+        "examples": "林 (はやし) woods; thicket",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "森",
+        "reading_1": "シン",
+        "reading_2": "もり",
+        "meaning": "forest; woods",
+        "examples": "森 (もり) forest",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "業",
+        "reading_1": "ギョウ、ゴウ",
+        "reading_2": "わざ",
+        "meaning": "arts; vocation",
+        "examples": "卒業 (そつぎょう) graduation\n工業 (こうぎょう) industry; industrial\n授業 (じゅぎょう) lesson; class work\n産業 (さんぎょう) industry",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "楽",
+        "reading_1": "ガク、ゴウ、ラク",
+        "reading_2": "この・む、たの・\nしい、たの・しむ",
+        "meaning": "comfort; ease",
+        "examples": "楽しい (たのしい) enjoyable; fun\n楽しみ (たのしみ) enjoyment; pleasure\n楽しむ (たのしむ) to enjoy oneself; to have fun\n音楽 (おんがく) music",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "歌",
+        "reading_1": "カ",
+        "reading_2": "うた、うた・う",
+        "meaning": "sing; song",
+        "examples": "歌 (うた) song\n歌う (うたう) to sing | to recite a poem",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "止",
+        "reading_1": "シ",
+        "reading_2": "とど・まる、とど\n・める、と・まる\n、と・める、や・\nむ、や・める",
+        "meaning": "halt; stop",
+        "examples": "止まる (とまる) to stop\n止む (やむ) to cease; to stop\n止める (とめる) to stop; to turn off; to park\n止める (やめる) to stop (an activity); to quit",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "正",
+        "reading_1": "ショウ、セイ",
+        "reading_2": "ただ・しい、まさ\n・に",
+        "meaning": "correct",
+        "examples": "正しい (ただしい) right; correct\n正月 (しょうがつ) New Year (esp. the first few days); January",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "歩",
+        "reading_1": "フ、ブ、ホ",
+        "reading_2": "あゆ・む、ある・\nく",
+        "meaning": "counter for steps; walk",
+        "examples": "散歩 (さんぽ) walk; stroll\n歩く (あるく) to walk",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "死",
+        "reading_1": "シ",
+        "reading_2": "し・ぬ",
+        "meaning": "death",
+        "examples": "死ぬ (しぬ) to die; to pass away",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "民",
+        "reading_1": "ミン",
+        "reading_2": "たみ",
+        "meaning": "nation; people",
+        "examples": "市民 (しみん) city resident; townspeople",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "池",
+        "reading_1": "チ",
+        "reading_2": "いけ",
+        "meaning": "pond; pool",
+        "examples": "池 (いけ) pond",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "注",
+        "reading_1": "チュウ",
+        "reading_2": "さ・す、そそ・ぐ\n、つ・ぐ",
+        "meaning": "annotate; comment; concentrate on;\nflow into",
+        "examples": "注射 (ちゅうしゃ) injection; shot\n注意 (ちゅうい) caution; attention; warning",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "洋",
+        "reading_1": "ヨウ",
+        "reading_2": "",
+        "meaning": "ocean; sea; Western style; foreign",
+        "examples": "洋服 (ようふく) Western-style clothes\n西洋 (せいよう) the west; Western countries",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "洗",
+        "reading_1": "セン",
+        "reading_2": "あら・う",
+        "meaning": "inquire into; probe; wash",
+        "examples": "お手洗い (おてあらい) toilet; restroom\n洗う (あらう) to wash; to cleanse\n洗濯 (せんたく) washing; laundry",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "海",
+        "reading_1": "カイ",
+        "reading_2": "うみ",
+        "meaning": "ocean",
+        "examples": "海 (うみ) sea; ocean\n海岸 (かいがん) coast; beach",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "漢",
+        "reading_1": "カン",
+        "reading_2": "",
+        "meaning": "China; Sino-",
+        "examples": "漢字 (かんじ) Chinese characters; kanji",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "牛",
+        "reading_1": "ギュウ",
+        "reading_2": "うし",
+        "meaning": "cow",
+        "examples": "牛乳 (ぎゅうにゅう) (cow's) milk\n牛肉 (ぎゅうにく) beef",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "物",
+        "reading_1": "ブツ、モツ",
+        "reading_2": "もの",
+        "meaning": "matter; object; thing",
+        "examples": "動物 (どうぶつ) animal\n動物園 (どうぶつえん) zoo\n果物 (くだもの) fruit\n荷物 (にもつ) luggage; package\n見物 (けんぶつ) sightseeing; watching",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "特",
+        "reading_1": "トク",
+        "reading_2": "",
+        "meaning": "special",
+        "examples": "特に (とくに) particularly; especially\n特別 (とくべつ) special\n特急 (とっきゅう) limited express (train, faster than an express)",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "犬",
+        "reading_1": "ケン",
+        "reading_2": "いぬ",
+        "meaning": "dog",
+        "examples": "犬 (いぬ) dog",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "理",
+        "reading_1": "リ",
+        "reading_2": "ことわり",
+        "meaning": "arrangement; justice; logic; reason",
+        "examples": "地理 (ちり) geography\n料理 (りょうり) cooking; cuisine\n無理 (むり) impossible\n理由 (りゆう) reason; motive",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "産",
+        "reading_1": "サン",
+        "reading_2": "う・まれる、う・\nむ",
+        "meaning": "childbirth; native; products; property",
+        "examples": "お土産 (おみやげ) present; souvenir\n生産 (せいさん) production; manufacture\n産業 (さんぎょう) industry",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "用",
+        "reading_1": "ヨウ",
+        "reading_2": "もち・いる",
+        "meaning": "business; employ; use",
+        "examples": "利用 (りよう) use; utilization\n用 (よう) business; task | use; purpose\n用事 (ようじ) things to do; errand; business (to take care of)\n用意 (ようい) preparation; arrangements",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "田",
+        "reading_1": "デン",
+        "reading_2": "た",
+        "meaning": "rice field; rice paddy",
+        "examples": "田舎 (いなか) rural area; countryside",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "町",
+        "reading_1": "チョウ",
+        "reading_2": "まち",
+        "meaning": "block; street; town; village",
+        "examples": "町 (まち) town",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "画",
+        "reading_1": "エ、カク、ガ",
+        "reading_2": "えが・く、はか・\nる",
+        "meaning": "brush-stroke; picture",
+        "examples": "映画 (えいが) movie; film\n映画館 (えいがかん) movie theatre\n漫画 (まんが) cartoon; comic\n計画 (けいかく) plan; schedule",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "界",
+        "reading_1": "カイ",
+        "reading_2": "",
+        "meaning": "boundary; world",
+        "examples": "世界 (せかい) world",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "病",
+        "reading_1": "ビョウ",
+        "reading_2": "やまい、や・む",
+        "meaning": "ill; sick",
+        "examples": "病気 (びょうき) illness; disease\n病院 (びょういん) hospital",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "発",
+        "reading_1": "ハツ、ホツ",
+        "reading_2": "た・つ、つか・わ\nす、はな・つ",
+        "meaning": "departure; disclose; emit; publish; start\nfrom",
+        "examples": "出発 (しゅっぱつ) departure\n発音 (はつおん) pronunciation",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "目",
+        "reading_1": "ボク、モク",
+        "reading_2": "め",
+        "meaning": "eye; insight; experience; favor",
+        "examples": "目 (め) eye; eyeball\n真面目 (まじめ) diligent; serious; honest\n～目 (～め) number in a sequence",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "県",
+        "reading_1": "ケン",
+        "reading_2": "",
+        "meaning": "prefecture",
+        "examples": "千葉県 (ちばけん) Chiba Prefeture",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "真",
+        "reading_1": "シン",
+        "reading_2": "ま、まこと",
+        "meaning": "Buddhist sect; reality; true",
+        "examples": "写真 (しゃしん) photograph; photo; picture\n真中 (まんなか) middle; center\n真面目 (まじめ) diligent; serious; honest",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "着",
+        "reading_1": "ジャク、チャク",
+        "reading_2": "き・せる、き・る\n、つ・く、つ・け\nる",
+        "meaning": "arrive; don; wear",
+        "examples": "上着 (うわぎ) coat; tunic; jacket; outer garment\n下着 (したぎ) underwear\n着く (つく) to arrive at; to reach\n着る (きる) to wear; to put on\n着物 (きもの) kimono (or other trad. Japanese clothing)",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "知",
+        "reading_1": "チ",
+        "reading_2": "し・らせる、し・\nる",
+        "meaning": "know; wisdom",
+        "examples": "承知 (しょうち) consent; acceptance\n知らせる (しらせる) to notify; to inform\n知る (しる) to know",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "短",
+        "reading_1": "タン",
+        "reading_2": "みじか・い",
+        "meaning": "brevity; short; defect; fault",
+        "examples": "短い (みじかい) short",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "研",
+        "reading_1": "ケン",
+        "reading_2": "と・ぐ",
+        "meaning": "polish; sharpen",
+        "examples": "研究 (けんきゅう) study; research\n研究室 (けんきゅうしつ) laboratory",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "社",
+        "reading_1": "シャ",
+        "reading_2": "やしろ",
+        "meaning": "association; company; shrine",
+        "examples": "会社 (かいしゃ) company\n社会 (しゃかい) society\n社長 (しゃちょう) company president\n神社 (じんじゃ) Shinto shrine",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "私",
+        "reading_1": "シ",
+        "reading_2": "わたくし、わたし",
+        "meaning": "I; me; private",
+        "examples": "私 (わたし) I; me",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "秋",
+        "reading_1": "シュウ",
+        "reading_2": "あき",
+        "meaning": "autumn",
+        "examples": "秋 (あき) autumn; fall",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "究",
+        "reading_1": "キュウ、ク",
+        "reading_2": "きわ・める",
+        "meaning": "research; study",
+        "examples": "研究 (けんきゅう) study; research\n研究室 (けんきゅうしつ) laboratory",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "空",
+        "reading_1": "クウ",
+        "reading_2": "あ・く、あ・ける\n、から、す・く",
+        "meaning": "empty; vacuum; sky",
+        "examples": "空 (そら) sky\n空く (あく) (あく) to be open; to become empty\n空く (すく) (すく) to become less crowded; to get empty\n空気 (くうき) air; atmosphere | mood; situation\n空港 (くうこう) airport",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "立",
+        "reading_1": "リツ、リュウ",
+        "reading_2": "た・つ、た・てる",
+        "meaning": "erect; rise; stand up",
+        "examples": "役に立つ (やくにたつ) to be useful\n立つ (たつ) to stand; to rise\n立てる (たてる) to stand up; to erect\n立派 (りっぱ) splendid; fine",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "答",
+        "reading_1": "トウ",
+        "reading_2": "こた・える",
+        "meaning": "answer; solution",
+        "examples": "答 (こたえ) answer; reply\n答える (こたえる) to answer; to reply",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "紙",
+        "reading_1": "シ",
+        "reading_2": "かみ",
+        "meaning": "paper",
+        "examples": "手紙 (てがみ) letter\n紙 (かみ) paper",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "終",
+        "reading_1": "シュウ",
+        "reading_2": "お・える、お・わ\nる",
+        "meaning": "end; finish",
+        "examples": "終わり (おわり) the end\n終わる (おわる) to end; to finish",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "習",
+        "reading_1": "シュウ",
+        "reading_2": "なら・う",
+        "meaning": "learn",
+        "examples": "予習 (よしゅう) preparation for a lesson\n復習 (ふくしゅう) review\n練習 (れんしゅう) practice\n習う (ならう) to learn\n習慣 (しゅうかん) habit; custom",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "考",
+        "reading_1": "コウ",
+        "reading_2": "かんが・える",
+        "meaning": "consider",
+        "examples": "考える (かんがえる) to think; to ponder",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "者",
+        "reading_1": "シャ",
+        "reading_2": "もの",
+        "meaning": "person",
+        "examples": "医者 (いしゃ) doctor\n歯医者 (はいしゃ) dentist",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "肉",
+        "reading_1": "ニク",
+        "reading_2": "",
+        "meaning": "meat",
+        "examples": "牛肉 (ぎゅうにく) beef\n肉 (にく) flesh | meat\n豚肉 (ぶたにく) pork\n鶏肉 (とりにく) chicken meat",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "自",
+        "reading_1": "シ、ジ",
+        "reading_2": "みずか・ら",
+        "meaning": "oneself",
+        "examples": "自分 (じぶん) myself; oneself\n自動車 (じどうしゃ) automobile\n自由 (じゆう) freedom\n自転車 (じてんしゃ) bicycle",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "色",
+        "reading_1": "シキ、ショク",
+        "reading_2": "いろ",
+        "meaning": "color",
+        "examples": "景色 (けしき) scenery; scene; landscape\n色 (いろ) color\n色々 (いろいろ) various\n茶色 (ちゃいろ) brown\n黄色い (きいろい) yellow",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "花",
+        "reading_1": "カ",
+        "reading_2": "はな",
+        "meaning": "flower",
+        "examples": "花 (はな) flower\n花瓶 (かびん) (flower) vase\n花見 (はなみ) cherry blossom viewing",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "英",
+        "reading_1": "エイ",
+        "reading_2": "",
+        "meaning": "England; English",
+        "examples": "英語 (えいご) English",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "茶",
+        "reading_1": "サ、チャ",
+        "reading_2": "",
+        "meaning": "tea",
+        "examples": "お茶 (おちゃ) tea (usu. Green)\n喫茶店 (きっさてん) coffee shop; cafe\n紅茶 (こうちゃ) black tea\n茶色 (ちゃいろ) brown",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "菜",
+        "reading_1": "サイ",
+        "reading_2": "な",
+        "meaning": "greens; vegetable",
+        "examples": "野菜 (やさい) vegetable",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "薬",
+        "reading_1": "ヤク",
+        "reading_2": "くすり",
+        "meaning": "chemical; medicine",
+        "examples": "薬 (くすり) medicine; pharmaceuticals",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "親",
+        "reading_1": "シン",
+        "reading_2": "おや、した・しい\n、した・しむ",
+        "meaning": "parent; relative; intimacy",
+        "examples": "両親 (りょうしん) both parents\n親 (おや) parent(s)\n親切 (しんせつ) kindness; gentleness",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "言",
+        "reading_1": "ゲン、ゴン",
+        "reading_2": "い・う",
+        "meaning": "say; word",
+        "examples": "言う (いう) to say; to utter\n言葉 (ことば) word; phrase",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "計",
+        "reading_1": "ケイ",
+        "reading_2": "はか・る",
+        "meaning": "measure; plan",
+        "examples": "時計 (とけい) watch; clock\n計画 (けいかく) plan; schedule",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "試",
+        "reading_1": "シ",
+        "reading_2": "こころ・みる、た\nめ・す",
+        "meaning": "test; try",
+        "examples": "試合 (しあい) match; game\n試験 (しけん) exam; test",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "説",
+        "reading_1": "セツ、ゼイ",
+        "reading_2": "と・く",
+        "meaning": "explanation; opinion",
+        "examples": "小説 (しょうせつ) novel; (short) story\n説明 (せつめい) explanation; exposition",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "買",
+        "reading_1": "バイ",
+        "reading_2": "か・う",
+        "meaning": "buy",
+        "examples": "買い物 (かいもの) shopping; purchased goods\n買う (かう) to buy",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "貸",
+        "reading_1": "タイ",
+        "reading_2": "か・す",
+        "meaning": "lend",
+        "examples": "貸す (かす) to lend",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "質",
+        "reading_1": "シチ、シツ、チ",
+        "reading_2": "",
+        "meaning": "matter; quality",
+        "examples": "質問 (しつもん) question; inquiry",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "赤",
+        "reading_1": "シャク、セキ",
+        "reading_2": "あか、あか・い、\nあか・らむ、あか\n・らめる",
+        "meaning": "red",
+        "examples": "赤 (あか) red; crimson; scarlet\n赤い (あかい) red\n赤ちゃん (あかちゃん) baby\n赤ん坊 (あかんぼう) baby; infant",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "走",
+        "reading_1": "ソウ",
+        "reading_2": "はし・る",
+        "meaning": "run",
+        "examples": "走る (はしる) to run",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "起",
+        "reading_1": "キ",
+        "reading_2": "お・きる、お・こ\nす、お・こる",
+        "meaning": "get up; wake up",
+        "examples": "起きる (おきる) to get up; to wake up\n起こす (おこす) to wake up\n起す (おこす) to wake up",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "足",
+        "reading_1": "ソク",
+        "reading_2": "あし、た・す、た\n・りる、た・る",
+        "meaning": "leg; foot; be sufficient",
+        "examples": "足 (あし) foot | leg\n足す (たす) to add\n足りる (たりる) to be sufficient; to be enough",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "転",
+        "reading_1": "テン",
+        "reading_2": "ころ・がす、ころ\n・がる、ころ・げ\nる、ころ・ぶ",
+        "meaning": "revolve",
+        "examples": "自転車 (じてんしゃ) bicycle\n運転 (うんてん) operation (of a machine, etc.); driving\n運転手 (うんてんしゅ) driver; chauffeur",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "軽",
+        "reading_1": "ケイ",
+        "reading_2": "かる・い、かろ・\nやか",
+        "meaning": "light; unimportant",
+        "examples": "軽い (かるい) light (i.e. not heavy)",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "近",
+        "reading_1": "キン、コン",
+        "reading_2": "ちか・い",
+        "meaning": "akin; near",
+        "examples": "最近 (さいきん) recently\n近い (ちかい) near; close\n近く (ちかく) near\n近所 (きんじょ) neighborhood",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "送",
+        "reading_1": "ソウ",
+        "reading_2": "おく・る",
+        "meaning": "escort; send",
+        "examples": "放送 (ほうそう) broadcast\n送る (おくる) to send; to dispatch | to escort",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "通",
+        "reading_1": "ツ、ツウ",
+        "reading_2": "かよ・う、とお・\nす、とお・る",
+        "meaning": "avenue; commute; pass through",
+        "examples": "交通 (こうつう) traffic; transportation; communication\n普通 (ふつう) usual; ordinary\n通う (かよう) to go to (school, work, etc.); to commute\n通り (とおり) street; road\n通る (とおる) to pass by; to go through",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "週",
+        "reading_1": "シュウ",
+        "reading_2": "",
+        "meaning": "week",
+        "examples": "今週 (こんしゅう) this week\n来週 (らいしゅう) next week\n毎週 (まいしゅう) every week\n～週間 (～しゅうかん) period of weeks",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "進",
+        "reading_1": "シン",
+        "reading_2": "すす・む、すす・\nめる",
+        "meaning": "advance; proceed",
+        "examples": "進む (すすむ) to advance; to proceed",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "運",
+        "reading_1": "ウン",
+        "reading_2": "はこ・ぶ",
+        "meaning": "carry; destiny; fate",
+        "examples": "運ぶ (はこぶ) to carry\n運動 (うんどう) exercise; physical training\n運転 (うんてん) operation (of a machine, etc.); driving\n運転手 (うんてんしゅ) driver; chauffeur",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "道",
+        "reading_1": "トウ、ドウ",
+        "reading_2": "みち",
+        "meaning": "road-way; street; teachings",
+        "examples": "柔道 (じゅうどう) judo\n水道 (すいどう) water supply; water works\n道 (みち) road; street\n道具 (どうぐ) tool; apparatus; device",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "遠",
+        "reading_1": "エン、オン",
+        "reading_2": "とお・い",
+        "meaning": "far",
+        "examples": "遠い (とおい) far; distant\n遠く (とおく) far away; distant\n遠慮 (えんりょ) holding back (out of politeness)",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "都",
+        "reading_1": "ツ、ト",
+        "reading_2": "みやこ",
+        "meaning": "capital; metropolis",
+        "examples": "都 (と) metropolis; city\n都合 (つごう) circumstances; condition | arrangement",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "重",
+        "reading_1": "ジュウ、チョウ",
+        "reading_2": "おも・い、かさ・\nなる、かさ・ねる",
+        "meaning": "heavy; important; pile up",
+        "examples": "重い (おもい) heavy; weighty",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "野",
+        "reading_1": "ヤ",
+        "reading_2": "の",
+        "meaning": "field; rustic",
+        "examples": "野菜 (やさい) vegetable",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "銀",
+        "reading_1": "ギン",
+        "reading_2": "しろがね",
+        "meaning": "silver",
+        "examples": "銀行 (ぎんこう) bank",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "門",
+        "reading_1": "モン",
+        "reading_2": "かど",
+        "meaning": "gate",
+        "examples": "専門 (せんもん) speciality; area of expertise\n門 (もん) gate",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "開",
+        "reading_1": "カイ",
+        "reading_2": "あ・く、あ・ける\n、ひら・く、ひら\n・ける",
+        "meaning": "open; unfold",
+        "examples": "開く (あく) to open (e.g. doors)\n開く（ひらく） (ひらく) to open\n開ける (あける) to open (a door, etc.); to unwrap; to unlock",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "院",
+        "reading_1": "イン",
+        "reading_2": "",
+        "meaning": "institution",
+        "examples": "入院 (にゅういん) hospitalization\n病院 (びょういん) hospital\n退院 (たいいん) discharge from hospital",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "集",
+        "reading_1": "シュウ",
+        "reading_2": "あつ・まる、あつ\n・める",
+        "meaning": "flock; gather",
+        "examples": "集まる (あつまる) to gather\n集める (あつめる) to collect; to assemble; to gather",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "青",
+        "reading_1": "ショウ、セイ",
+        "reading_2": "あお、あお・い",
+        "meaning": "blue; green",
+        "examples": "青 (あお) blue; green\n青い (あおい) blue; green",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "音",
+        "reading_1": "イン、オン",
+        "reading_2": "おと、ね",
+        "meaning": "noise; sound",
+        "examples": "発音 (はつおん) pronunciation\n音 (おと) sound; noise\n音楽 (おんがく) music",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "頭",
+        "reading_1": "ズ、ト、トウ",
+        "reading_2": "あたま、かしら",
+        "meaning": "head",
+        "examples": "頭 (あたま) head",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "題",
+        "reading_1": "ダイ",
+        "reading_2": "",
+        "meaning": "subject; topic",
+        "examples": "問題 (もんだい) question (e.g. on a test); problem\n宿題 (しゅくだい) homework; assignment",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "顔",
+        "reading_1": "ガン",
+        "reading_2": "かお",
+        "meaning": "expression; face",
+        "examples": "顔 (かお) face | look; expression",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "風",
+        "reading_1": "フ、フウ",
+        "reading_2": "かぜ",
+        "meaning": "air; manner; style; wind",
+        "examples": "台風 (たいふう) typhoon; hurricane\n風 (かぜ) wind; breeze\n風呂 (ふろ) bath; bathhouse\n風邪 (かぜ) common cold",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "飯",
+        "reading_1": "ハン",
+        "reading_2": "めし",
+        "meaning": "boiled rice; meal",
+        "examples": "夕飯 (ゆうめし、ゆうはん) evening meal\n御飯 (ごはん) cooked rice | meal\n晩御飯 (ばんごはん) dinner",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "飲",
+        "reading_1": "イン",
+        "reading_2": "の・む",
+        "meaning": "drink",
+        "examples": "飲み物 (のみもの) drink; beverage\n飲む (のむ) to drink; to swallow; to take (medicine)",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "館",
+        "reading_1": "カン",
+        "reading_2": "やかた",
+        "meaning": "(large) building",
+        "examples": "図書館 (としょかん) library\n大使館 (たいしかん) embassy\n旅館 (りょかん) Japanese-style lodging\n映画館 (えいがかん) movie theatre\n美術館 (びじゅつかん) art museum",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "首",
+        "reading_1": "シュ",
+        "reading_2": "くび",
+        "meaning": "neck",
+        "examples": "首 (くび) neck",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "駅",
+        "reading_1": "エキ",
+        "reading_2": "",
+        "meaning": "station",
+        "examples": "駅 (えき) station",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "験",
+        "reading_1": "ケン、ゲン",
+        "reading_2": "",
+        "meaning": "testing; verification",
+        "examples": "経験 (けいけん) experience\n試験 (しけん) exam; test",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "魚",
+        "reading_1": "ギョ",
+        "reading_2": "さかな",
+        "meaning": "fish",
+        "examples": "魚 (さかな) fish",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "鳥",
+        "reading_1": "チョウ",
+        "reading_2": "とり",
+        "meaning": "bird; chicken",
+        "examples": "小鳥 (ことり) small bird\n鳥 (とり) bird",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "黒",
+        "reading_1": "コク",
+        "reading_2": "くろ、くろ・い",
+        "meaning": "black",
+        "examples": "黒 (くろ) black\n黒い (くろい) black",
+        "metadata": {
+            "level": "N4",
+            "category": "kanji"
+        }
+    }
+]

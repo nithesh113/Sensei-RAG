@@ -1,0 +1,574 @@
+[
+    {
+        "japanese": "～です",
+        "reading_1": "～が～です。\n～は～です。",
+        "reading_2": "～ is/am/are ～",
+        "meaning": "これは私の携帯です。\nThis is my phone.\n彼のお姉さんは20歳です。\nHis older sister is 20 years old.",
+        "examples": "",
+        "metadata": {
+            "level": "N5",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "も",
+        "reading_1": "",
+        "reading_2": "too; also",
+        "meaning": "来月のライブに行きたい！僕も行きたい！\nI want to go to the concert next month. I also want to go.\nうどんが好きです。ラーメンも好きです。\nI like ramen. I also like udon.",
+        "examples": "",
+        "metadata": {
+            "level": "N5",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "で",
+        "reading_1": "",
+        "reading_2": "marks the place where an action takes\nplace.\nMarks the means by which you do\nsomething.",
+        "meaning": "食堂で昼ご飯を食べました。\nI ate lunch at the cafeteria\n電車で学校に行きます。\nI go to school by train.",
+        "examples": "",
+        "metadata": {
+            "level": "N5",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～に/へ行く\n～に/へ来る",
+        "reading_1": "Placeに/へ行く\nPlaceに/へ来る",
+        "reading_2": "go to ～\ncome to ～",
+        "meaning": "駅に行きます。\nI will go the the station.\n明日友達の家へ行きます。\nI will go to my friend’s house tomorrow.",
+        "examples": "",
+        "metadata": {
+            "level": "N5",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～に乗る\n～を降りる",
+        "reading_1": "",
+        "reading_2": "ride on ～; get on ～\nGet off ～",
+        "meaning": "渋谷から電車に乗る。\nI will ride the train from Shibuya.\n駅でバスを降りてください。\nPlease get off the bus at the station.",
+        "examples": "",
+        "metadata": {
+            "level": "N5",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～に上げる\n～にもらう",
+        "reading_1": "",
+        "reading_2": "give to ～\nReceive from ～",
+        "meaning": "子供に本を上げました。\nI gave the book to the child.\n友達にプレゼントをもらいました。\nI received a present from my friend.",
+        "examples": "",
+        "metadata": {
+            "level": "N5",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "Timeに",
+        "reading_1": "",
+        "reading_2": "at, during, etc.",
+        "meaning": "7時に起きました。\nI woke up at 7:00.\n冬に雪が降ります。\nIt snows during winter.",
+        "examples": "",
+        "metadata": {
+            "level": "N5",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "を",
+        "reading_1": "",
+        "reading_2": "marks the direct object",
+        "meaning": "中華料理を食べましょう！\nLet’s eat chinese food!\n金曜日までにレポートを出してください。\nPlease turn in your report by Friday.",
+        "examples": "",
+        "metadata": {
+            "level": "N5",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～ませんか？",
+        "reading_1": "",
+        "reading_2": "Won't you ～? the speaker is making\nan invitation to ～",
+        "meaning": "一緒に映画を見に行きませんか？\nWon’t you go see a movie together?\nこの後食事に行かない？\nWant to go have a meal after this?",
+        "examples": "",
+        "metadata": {
+            "level": "N5",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "は",
+        "reading_1": "",
+        "reading_2": "marks the subject",
+        "meaning": "宿題は明日までに出してください。\nAs for your homework, please turn it in by tomorrow.",
+        "examples": "",
+        "metadata": {
+            "level": "N5",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～があります",
+        "reading_1": "（Placeに）～があります",
+        "reading_2": "～ exists. There is ～ (at/on/in ～).",
+        "meaning": "机の上にペンがあります。\nThere is a pen on the desk.\nどこにりんごがありますか？\nWhere are the apples?",
+        "examples": "",
+        "metadata": {
+            "level": "N5",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～がいます",
+        "reading_1": "（Placeに）～がいます",
+        "reading_2": "～ exists. There is ～ (at/on/in ～).",
+        "meaning": "母が家にいます。\nMy mother is at home.\nさっき教室にジョンがいました。\nJohn was in the classroom a little while ago.",
+        "examples": "",
+        "metadata": {
+            "level": "N5",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～と～",
+        "reading_1": "",
+        "reading_2": "～ and ～",
+        "meaning": "トムとジョンが教室にいます。\nTom and John are in the classroom.\n昼ご飯にパンと肉を食べました。\nI ate bread and meat for lunch.",
+        "examples": "",
+        "metadata": {
+            "level": "N5",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～と",
+        "reading_1": "",
+        "reading_2": "with ～",
+        "meaning": "友達と映画を見ます。\nI will see the movie with a friend.",
+        "examples": "",
+        "metadata": {
+            "level": "N5",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～ましょう",
+        "reading_1": "V-Stemましょう",
+        "reading_2": "I’ll ～. Let’s ～. Polite volitional form\nof the verb.",
+        "meaning": "あのレストランで晩ご飯を食べましょうか？\nShall we have dinner at that restaurant?\nこれが終わってから、休憩しましょう。\nLet’s take a break after this is done.",
+        "examples": "",
+        "metadata": {
+            "level": "N5",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～てください",
+        "reading_1": "V-てください",
+        "reading_2": "Please ～.",
+        "meaning": "あそこで待ってください。\nPlease wait over there.\n空港に着いたら、連絡してください。\nPlease contact me when you arrive at the airport.",
+        "examples": "",
+        "metadata": {
+            "level": "N5",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～ないでください",
+        "reading_1": "V-ないでください",
+        "reading_2": "Please do not ～",
+        "meaning": "熱いから触らないでください。\nIt is hot so please do not touch it.\nちょうど8時に始めるので、遅れないでください。\nWe will start exactly at 8:00, so don’t be late.",
+        "examples": "",
+        "metadata": {
+            "level": "N5",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～てもいいです",
+        "reading_1": "V-てもいいです",
+        "reading_2": "You may ～",
+        "meaning": "この牛乳を飲んでもいいですか？\nMay I drink this milk?\n試験でノートを見てもいいです。\nYou may look at your notes during the test.",
+        "examples": "",
+        "metadata": {
+            "level": "N5",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～てはいけません",
+        "reading_1": "V-てはいけません",
+        "reading_2": "You must not ～",
+        "meaning": "ここに車を止めてはいけません。\nYou must not park your car here.\nゴミをポイ捨てはいけません。\nYou must not litter.",
+        "examples": "",
+        "metadata": {
+            "level": "N5",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～から～まで",
+        "reading_1": "",
+        "reading_2": "From ～ to ～",
+        "meaning": "金曜日の仕事は9時から18時までです。\nWork on Friday is from 9:00 to 18:00.\n毎日学校は8時半からです。\nSchool is from 8:30 everyday.",
+        "examples": "",
+        "metadata": {
+            "level": "N5",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～ている",
+        "reading_1": "V-ている",
+        "reading_2": "～ing. Progressive form of a verb.",
+        "meaning": "今妹が勉強しています。\nMy younger sister is studying now.\nジョンが電話で話しているので、終わるまで待ちましょう。\nJon is talking on the phone now, so let’s wait until he’s done.",
+        "examples": "",
+        "metadata": {
+            "level": "N5",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～に行く\n～に来る",
+        "reading_1": "V-Stemに行く\nV-Stemに来る",
+        "reading_2": "To go ～\nTo come ～",
+        "meaning": "卵を買いに行くね。\nI will go and buy eggs.\n家に遊びに来る？\nWill you come to play at my place?",
+        "examples": "",
+        "metadata": {
+            "level": "N5",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～のが好きです。",
+        "reading_1": "V-るのが好きです。",
+        "reading_2": "I like ～",
+        "meaning": "服を買うのが好きです。\nI like to buy clothes.\nどんな食べ物が好きですか？辛いのが好きです。\nWhat kind of food do you like? I like spicy food.",
+        "examples": "",
+        "metadata": {
+            "level": "N5",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～のが上手です。\n～のが下手です。",
+        "reading_1": "V-るのが上手です。\nV-るのが下手です。",
+        "reading_2": "I am good/skillful at ～\nI am bad/unskillful at ～",
+        "meaning": "日本語を読むのが下手です。\nI am not good at reading Japanese.\nジョンは映画を作るのが上手です。\nJohn is good at making movies.",
+        "examples": "",
+        "metadata": {
+            "level": "N5",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "まだ～ていません",
+        "reading_1": "まだV-ていません",
+        "reading_2": "Still have not ～",
+        "meaning": "まだレポートを書いていない。\nI still haven’t written the report.\nまだジョンは銀行に行っていません。\nJohn still has not gone to the bank.",
+        "examples": "",
+        "metadata": {
+            "level": "N5",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～の方が～より～です",
+        "reading_1": "",
+        "reading_2": "～ is more ～ than ～",
+        "meaning": "この時計の方がその時計より高いです。\nThis watch is more expensive than that one.\nジョンの方は英語が上手です。\nJon is better at English.",
+        "examples": "",
+        "metadata": {
+            "level": "N5",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～の中で～が一番～で\nす",
+        "reading_1": "",
+        "reading_2": "Out of ～, ～ is the most ～",
+        "meaning": "東京の中でこのラーメンが一番美味しいです。\nThis ramen is the most delicious in Tokyo.\nあのチームの中で田中さんが一番速いです。\nOut of that team, Tanaka is the fastest.",
+        "examples": "",
+        "metadata": {
+            "level": "N5",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～つもりです",
+        "reading_1": "",
+        "reading_2": "Intend to ～",
+        "meaning": "来週新しい映画を見に行くつもりです。\nI intend to go and see the new movie next week.\n図書館に借りた本が終わったから、明日返すつもりです。\nI finished the book I borrowed from the library, so I intend to return it tomorrow.",
+        "examples": "",
+        "metadata": {
+            "level": "N5",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～になる\n～くなる",
+        "reading_1": "na-adjになる\ni-adjくなる",
+        "reading_2": "To become ～",
+        "meaning": "6月から暑くなるよ。\nIt will become hot from June.\nジョンよりベースボールが上手になりたい。\nI want to become better than John at baseball.",
+        "examples": "",
+        "metadata": {
+            "level": "N5",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～たいです",
+        "reading_1": "V-Stemたいです",
+        "reading_2": "Want to ～",
+        "meaning": "フランス料理が食べたいです。\nI want to eat French food.\n父は新しいテレビが買いたいです。\nMy father wants to buy a new TV.",
+        "examples": "",
+        "metadata": {
+            "level": "N5",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～たり～たりする",
+        "reading_1": "V-たり、V-たりする",
+        "reading_2": "Doing things like ～ and ～",
+        "meaning": "休みの日に本を読んだり、喫茶店に行ったりします。\nOn my days off, I do things like read and go to coffee shops.\n本を読んだり、テレビを見たりするのが好きです。\nI like doing things like reading books and watching TV.",
+        "examples": "",
+        "metadata": {
+            "level": "N5",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～たことがあります",
+        "reading_1": "V-たことがあります",
+        "reading_2": "Have done ～",
+        "meaning": "この曲を聞いたことがあります。\nI have heard this song.\n彼はヨーロッパに行ったことがないです。\nHe has never been to Europe.",
+        "examples": "",
+        "metadata": {
+            "level": "N5",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～や～や",
+        "reading_1": "",
+        "reading_2": "Like ～ and/or ～. Indicates a list.",
+        "meaning": "いつも朝にりんごやオレンジを食べます。\nI always eat things like apples and oranges in the morning.\nトムはパソコンやエアコンの電気製品が好きです。\nTom likes electronics like computers and air conditioners.",
+        "examples": "",
+        "metadata": {
+            "level": "N5",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～んです\n～のです",
+        "reading_1": "",
+        "reading_2": "Indicates an explanation or implies a\nrequest.",
+        "meaning": "明日映画を見に行きませんか？ごめん、明日は仕事が忙しいんです。\nWon’t you go see a movie tomorrow? Sorry, I’m busy with work tomorrow.\n黒い靴を探しているんですが。\nI am looking for black shoes. (This is something you might say at a store. You\nare implying the question of do you sell black shoes? / where are the black\nshoes?)",
+        "examples": "",
+        "metadata": {
+            "level": "N5",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～すぎる",
+        "reading_1": "",
+        "reading_2": "Too ～",
+        "meaning": "ズボンが大きすぎるからベルトがないと落ちます。\nThese pants are too big so they will fall down without a belt.\n今夜のパーティでお酒を飲みすぎないでね。\nDon’t drink too much alcohol at tonight’s party.",
+        "examples": "",
+        "metadata": {
+            "level": "N5",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～た方がいい",
+        "reading_1": "V-た方がいい",
+        "reading_2": "It is better to ～\nYou should ～",
+        "meaning": "明日忙しいから今日買い物した方が良いよ。\nWe’re busy tomorrow, so it’s better if you do your shopping today.\n大事な発表なので、練習した方がいいですね。\nYou should practice because it is an important presentation.",
+        "examples": "",
+        "metadata": {
+            "level": "N5",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～から～",
+        "reading_1": "",
+        "reading_2": "Because ～, ～. ～, so ～",
+        "meaning": "さっき食べたから、あまりお腹が空いていない。\nI just ate, so I’m not really hungry now.",
+        "examples": "",
+        "metadata": {
+            "level": "N5",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～ので～",
+        "reading_1": "",
+        "reading_2": "Because ～, ～. ～, so ～",
+        "meaning": "アマゾンの方が安いので、注文しましょう。\nAmazon is cheaper, so let’s order it.\n今日は雨なので、傘を忘れないでね。\nToday is rain, so don’t forget your umbrella.",
+        "examples": "",
+        "metadata": {
+            "level": "N5",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～なくちゃいけない",
+        "reading_1": "",
+        "reading_2": "You must ～",
+        "meaning": "テレビを見る前に宿題をやらなくちゃいけない。\nYou must do homework before you watch TV.\n野菜も食べなくちゃいけない。\nYou must also eat vegetables.",
+        "examples": "",
+        "metadata": {
+            "level": "N5",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～でしょう",
+        "reading_1": "",
+        "reading_2": "Probably ～\nAs a question: Won’t you? Isn’t it?\n(often rhetorical)",
+        "meaning": "これは美味しいでしょう？\nThis is delicious, isn’t it?",
+        "examples": "",
+        "metadata": {
+            "level": "N5",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～前に",
+        "reading_1": "",
+        "reading_2": "Before ～",
+        "meaning": "食べる前に手を洗ってください。\nPlease wash your hands before you eat.",
+        "examples": "",
+        "metadata": {
+            "level": "N5",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～た後で",
+        "reading_1": "V-た後で",
+        "reading_2": "After ～",
+        "meaning": "運動した後でシャワーします。\nI will shower after exercising.\n昼ご飯を食べた後で行きましょう。\nLet’s go after eating lunch.",
+        "examples": "",
+        "metadata": {
+            "level": "N5",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～てから",
+        "reading_1": "V-てから",
+        "reading_2": "After ～. Usually this means\n“right/just after”.",
+        "meaning": "肉を焼いてから野菜を入れてください。\nPut the vegetables in after cooking the meat.\n食べてから走らない方が良いですよ。\nYou should not run just after eating.",
+        "examples": "",
+        "metadata": {
+            "level": "N5",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～のです",
+        "reading_1": "",
+        "reading_2": "Indicates possession or a modifying\nphrase.",
+        "meaning": "この本は私のです。\nThis book is mine.\nあのスーツはイタリアのです。\nThat suit is Italian.",
+        "examples": "",
+        "metadata": {
+            "level": "N5",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～ました",
+        "reading_1": "",
+        "reading_2": "Verb past tense form",
+        "meaning": "昨日サッカー試合を見ました。\nI watched the soccer game yesterday.\n今朝8時に起きました。\nI woke up at 8 this morning.",
+        "examples": "",
+        "metadata": {
+            "level": "N5",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "もう～ました",
+        "reading_1": "",
+        "reading_2": "I already ～",
+        "meaning": "あの映画を先週にもう見ました。\nI already saw that movie last week.\nもう食べましたか？\nHave you already eaten?",
+        "examples": "",
+        "metadata": {
+            "level": "N5",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～にする\n～くする",
+        "reading_1": "na-adjにする\ni-adjくする",
+        "reading_2": "To (purposefully) make it ～",
+        "meaning": "この部屋が暗いので、電気を明るくしてください。\nThis room is dark so please make the lights brighter.\nいつもラーメンを食べているから今日はうどんにする。\nI am always eating ramen, so today I will have udon.",
+        "examples": "",
+        "metadata": {
+            "level": "N5",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～ながら",
+        "reading_1": "V-Stemながら",
+        "reading_2": "While ～. Used when two actions\noccur at the same time.",
+        "meaning": "音楽を聞きながら日本語を勉強します。\nI study Japanese while listening to music.\nジョンはアイスクリームを食べながら歩いています。\nJon is walking while eating ice cream.",
+        "examples": "",
+        "metadata": {
+            "level": "N5",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "誰か\n何か\nどこか\nいつか",
+        "reading_1": "",
+        "reading_2": "Someone\nSomething\nSomewhere\nSometime",
+        "meaning": "授業の後どこかに行くつもりですか？\nDo you intend to go somewhere after class?\n何かを食べましたか？\nDid you eat something?",
+        "examples": "",
+        "metadata": {
+            "level": "N5",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "何も\n誰も",
+        "reading_1": "",
+        "reading_2": "Nothing\nNo one; nobody",
+        "meaning": "あの箱に何もないよ。\nThere is nothing in that box.\nまだ早いから誰も来ていないです。\nIt is still early, so no one has come yet.",
+        "examples": "",
+        "metadata": {
+            "level": "N5",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "どこにも",
+        "reading_1": "",
+        "reading_2": "Nowhere; not anywhere",
+        "meaning": "授業の後どこにも行かないです。\nI will not go anywhere after class.\n探しましたが、私の鞄はどこにもありません。\nI searched, but my bag was nowhere",
+        "examples": "",
+        "metadata": {
+            "level": "N5",
+            "category": "grammar"
+        }
+    },
+    {
+        "japanese": "～ですね？",
+        "reading_1": "",
+        "reading_2": "～, right? ～ isn’t it? Used to confirm\nsomething.",
+        "meaning": "明日の授業は9時からですね？\nTomorrow’s class is from 9, right?\nあの店に美味しい日本料理がありますね？\nThere is delicious Japanese food at that restaurant, right?",
+        "examples": "",
+        "metadata": {
+            "level": "N5",
+            "category": "grammar"
+        }
+    }
+]

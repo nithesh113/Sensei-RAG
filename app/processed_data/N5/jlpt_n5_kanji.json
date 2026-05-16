@@ -1,0 +1,1135 @@
+[
+    {
+        "japanese": "一",
+        "reading_1": "イチ",
+        "reading_2": "ひと～、ひと・\nつ",
+        "meaning": "one; one radical (no.1)",
+        "examples": "一つ[ひとつ] one (general counter)\n一人[ひとり] one person\n一番[いちばん] first | best; most",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "七",
+        "reading_1": "シチ",
+        "reading_2": "なな、なな・つ\n、なの",
+        "meaning": "seven",
+        "examples": "七つ[ななつ] seven (general counter)\n七日[なのか] the seventh day of the month",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "万",
+        "reading_1": "マン",
+        "reading_2": "",
+        "meaning": "10,000; ten thousand",
+        "examples": "十万[じゅうまん] 100,000",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "三",
+        "reading_1": "サン",
+        "reading_2": "みっ・つ、み・\nつ",
+        "meaning": "three",
+        "examples": "三つ[みっつ] three (general counter)\n三日[みっか] the third day of the month",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "上",
+        "reading_1": "ショウ、ジョ\nウ",
+        "reading_2": "あ・がる、あ・\nげる、うえ、う\nわ～",
+        "meaning": "above; up",
+        "examples": "上[あ]げる to raise; to elevate | to increase (price, quality,\nstatus, etc.)\n上手[じょうず] skillful; proficient; good (at)\n上着[うわぎ] coat; tunic; jacket; outer garment",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "下",
+        "reading_1": "カ、ゲ",
+        "reading_2": "さ・がる、さ・\nげる、した、く\nだ・さる",
+        "meaning": "below; descend;; inferior; low",
+        "examples": "地下鉄[ちかてつ] subway\n廊下[ろうか] corridor; hallway\n靴下[くつした] socks",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "中",
+        "reading_1": "チュウ",
+        "reading_2": "うち、なか",
+        "meaning": "center; in; inside; middle",
+        "examples": "中国[ちゅうごく] China",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "九",
+        "reading_1": "キュウ、ク",
+        "reading_2": "ここの、ここの\n・つ",
+        "meaning": "nine",
+        "examples": "九つ[ここのつ] nine (general counter)\n九日[ここのか] the ninth day of the month",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "二",
+        "reading_1": "ニ",
+        "reading_2": "ふた・つ",
+        "meaning": "two; two radical (no. 7)",
+        "examples": "二つ[ふたつ] two (general counter)\n二人[ふたり] two people; pair; couple\n二日[ふつか] second day of the month",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "五",
+        "reading_1": "ゴ",
+        "reading_2": "いつ、いつ・つ",
+        "meaning": "five",
+        "examples": "五つ[いつつ] five (general counter)\n五日[いつか] the fifth day of the month",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "人",
+        "reading_1": "ジン、ニン",
+        "reading_2": "～と、～り、ひ\nと",
+        "meaning": "person",
+        "examples": "一人[ひとり] one person\n二人[ふたり] two people; pair; couple\n外国人[がいこくじん] foreigner; foreign citizen\nご主人[しゅじん] (hon) your husband",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "今",
+        "reading_1": "コン",
+        "reading_2": "いま",
+        "meaning": "now",
+        "examples": "今年[ことし] this year\n今晩[こんばん] tonight\n今月[こんげつ] this month",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "休",
+        "reading_1": "キュウ",
+        "reading_2": "やす・む",
+        "meaning": "day off; rest; retire",
+        "examples": "休[やす]み rest | vacation; holiday\n休[やす]む to take a day off | to rest; to have a break\n夏休[なつやす]み summer vacation",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "会",
+        "reading_1": "カイ",
+        "reading_2": "あ・う",
+        "meaning": "association; join; meet; meeting",
+        "examples": "会[あ]う to meet\n会社[かいしゃ] company",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "何",
+        "reading_1": "カ",
+        "reading_2": "なに、なん",
+        "meaning": "what",
+        "examples": "何[なん]の料理[りょうり] What kind of food",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "先",
+        "reading_1": "セン",
+        "reading_2": "さき",
+        "meaning": "ahead; before; future; previous",
+        "examples": "先月[せんげつ] last month\n先生[せんせい] teacher; doctor\n先週[せんしゅう] last week",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "入",
+        "reading_1": "ニュウ",
+        "reading_2": "い・る、い・れ\nる、はい・る",
+        "meaning": "enter; insert",
+        "examples": "入[い]れる to put in; to insert\n入[はい]る to enter; to go into | to join; to enroll\n入口[いりぐち] entrance; entry",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "八",
+        "reading_1": "ハチ",
+        "reading_2": "や、やっ・つ、\nや・つ、よう",
+        "meaning": "eight; eight radical (no. 12)",
+        "examples": "八つ[やっつ] eight (general counter)\n八日[ようか] the eighth day of the month\n八百屋[やおや] greengrocer",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "六",
+        "reading_1": "ロク",
+        "reading_2": "む、むい、むっ\n・つ、む・つ",
+        "meaning": "six",
+        "examples": "六つ[むっつ] six (general counter)\n六ひ[むいか] sixth day of the month",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "円",
+        "reading_1": "エン",
+        "reading_2": "まる・い",
+        "meaning": "circle; round; yen",
+        "examples": "十円[じゅうえん] 10 yen",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "出",
+        "reading_1": "シュツ",
+        "reading_2": "だ・す、で・る",
+        "meaning": "come out; exit; go out; leave;\nprotrude; put out",
+        "examples": "出[だ]す to take out; to get out | to submit (e.g. thesis) | to send\n(e.g. letter)\n出[で]かける to go out (ex. on an outing); to set out\n出[で]る to leave; to exit; to go out;\n出口[でぐち] exit\n出来[でき]る to be able to do",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "分",
+        "reading_1": "フン、ブン",
+        "reading_2": "わ・かる、わ・\nかれる、わ・け\nる",
+        "meaning": "degree; know; understand;\nminute of time; part",
+        "examples": "分[わ]かる to understand; to comprehend\n半分[はんぶん] half\n多分[たぶん] perhaps; probably\n自分[じぶん] myself; oneself\n～分[ぶん] minutes (unit of time) | counter for minutes",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "前",
+        "reading_1": "ゼン",
+        "reading_2": "まえ",
+        "meaning": "before; in front",
+        "examples": "午前[ごぜん] morning; a.m.\n名前[なまえ] name | given name; first name",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "北",
+        "reading_1": "ホク",
+        "reading_2": "きた",
+        "meaning": "north",
+        "examples": "北[きた] north",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "十",
+        "reading_1": "ジュウ、ジュ\nッ",
+        "reading_2": "とお",
+        "meaning": "ten",
+        "examples": "十個[じゅっこ] 10 small objects\n十日[とおか] the tenth day of the month",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "千",
+        "reading_1": "セン",
+        "reading_2": "",
+        "meaning": "thousand",
+        "examples": "千[せん] thousand",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "午",
+        "reading_1": "ゴ",
+        "reading_2": "",
+        "meaning": "11AM-1PM; noon; seventh sign\nof Chinese zodiac; sign of the\nhorse",
+        "examples": "午前[ごぜん] morning; a.m.\n午後[ごご] afternoon; p.m.",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "半",
+        "reading_1": "ハン",
+        "reading_2": "なか・ば",
+        "meaning": "half; middle; odd number; part-;\nsemi-",
+        "examples": "半分[はんぶん] half",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "南",
+        "reading_1": "ナン",
+        "reading_2": "みなみ",
+        "meaning": "south",
+        "examples": "南[みなみ] south",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "友",
+        "reading_1": "ユウ",
+        "reading_2": "とも",
+        "meaning": "friend",
+        "examples": "友達[ともだち] friend; companion",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "口",
+        "reading_1": "ク、コウ",
+        "reading_2": "くち",
+        "meaning": "mouth",
+        "examples": "入口[いりぐち] entrance; entry\n出口[でぐち] exit",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "古",
+        "reading_1": "コ",
+        "reading_2": "ふる・い",
+        "meaning": "old",
+        "examples": "古[ふる]い old (not person); aged; stale",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "右",
+        "reading_1": "ウ、ユウ",
+        "reading_2": "みぎ",
+        "meaning": "right",
+        "examples": "右[みぎ] right",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "名",
+        "reading_1": "ミョウ、メイ",
+        "reading_2": "な",
+        "meaning": "distinguished; name",
+        "examples": "名前[なまえ] name | given name; first name\n平仮名[ひらがな] hiragana\n有名[ゆうめい] famous",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "四",
+        "reading_1": "シ",
+        "reading_2": "よん、よっ・つ\n、よ・つ",
+        "meaning": "four",
+        "examples": "四つ[よっつ] four (general counter)\n四日[よっか] fourth day of the month",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "国",
+        "reading_1": "コク",
+        "reading_2": "くに",
+        "meaning": "country",
+        "examples": "外国[がいこく] foreign country\n外国人[がいこくじん] foreigner; foreign citizen",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "土",
+        "reading_1": "ト、ド",
+        "reading_2": "つち",
+        "meaning": "earth; ground; soil",
+        "examples": "土曜日[どようび] Saturday",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "外",
+        "reading_1": "ガイ",
+        "reading_2": "そと、はず・す\n、はず・れる、\nほか",
+        "meaning": "outside",
+        "examples": "外国[がいこく] foreign country\n外国人[がいこくじん] foreigner; foreign citizen",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "多",
+        "reading_1": "タ",
+        "reading_2": "おお・い",
+        "meaning": "frequent; many; much",
+        "examples": "多分[たぶん] perhaps; probably",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "大",
+        "reading_1": "タイ、ダイ",
+        "reading_2": "おお・きい",
+        "meaning": "big; large",
+        "examples": "大丈夫[だいじょうぶ] safe; all right; alright; OK\n大使館[たいしかん] embassy\n大切[たいせつ] important; necessary\n大勢[おおぜい] many people\n大学[だいがく] university; college",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "天",
+        "reading_1": "テン",
+        "reading_2": "あめ",
+        "meaning": "heavens; imperial; sky",
+        "examples": "天気[てんき] weather",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "女",
+        "reading_1": "ジョ",
+        "reading_2": "おんな",
+        "meaning": "female; woman",
+        "examples": "女[おんな]の子[こ] girl; young woman",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "子",
+        "reading_1": "シ、ス",
+        "reading_2": "こ",
+        "meaning": "child",
+        "examples": "女[おんな]の子[こ] girl; young woman\n子供[こども] child; children\n帽子[ぼうし] hat\n男[おとこ]の子[こ] boy",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "学",
+        "reading_1": "ガク",
+        "reading_2": "まな・ぶ",
+        "meaning": "learning; science; study",
+        "examples": "大学[だいがく] university; college\n学校[がっこう] school\n留学生[りゅうがくせい] exchange student",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "安",
+        "reading_1": "アン",
+        "reading_2": "やす・い",
+        "meaning": "cheap; contented; low; peaceful;\nquiet; relax; rested",
+        "examples": "安[やす]い cheap; inexpensive",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "小",
+        "reading_1": "ショウ",
+        "reading_2": "ちい・さい",
+        "meaning": "little; small",
+        "examples": "小[ちい]さい small; little; tiny\n小[ちい]さな small; little; tiny",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "少",
+        "reading_1": "ショウ",
+        "reading_2": "すく・ない、す\nこ・し",
+        "meaning": "few; little",
+        "examples": "少[すく]ない few; a little\n少[すこ]し small quantity; little; few",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "山",
+        "reading_1": "サン",
+        "reading_2": "やま",
+        "meaning": "mountain",
+        "examples": "沢山[たくさん] a lot; many; a large number **Not always written\nin kanji",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "川",
+        "reading_1": "セン",
+        "reading_2": "かわ",
+        "meaning": "river",
+        "examples": "川[かわ] river",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "左",
+        "reading_1": "サ、シャ",
+        "reading_2": "ひだり",
+        "meaning": "left",
+        "examples": "左[ひだり] left",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "年",
+        "reading_1": "ネン",
+        "reading_2": "とし",
+        "meaning": "year",
+        "examples": "今年[ことし] this year\n再来年[さらいねん] year after next\n毎年[まいとし] every year; annually\n～年[ねん] year (unit of time) | counter for years",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "店",
+        "reading_1": "テン",
+        "reading_2": "みせ",
+        "meaning": "shop; store",
+        "examples": "喫茶店[きっさてん] coffee shop; cafe",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "後",
+        "reading_1": "コウ、ゴ",
+        "reading_2": "あと、うし・ろ",
+        "meaning": "back; behind; later",
+        "examples": "午後[ごご] afternoon; p.m.\n後[うし]ろ back; behind; rear",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "手",
+        "reading_1": "シュ、ズ",
+        "reading_2": "て、た",
+        "meaning": "hand",
+        "examples": "上手[じょうず] skillful; proficient; good (at)\n下手[へた] unskillful; poor; awkward\n切手[きって] stamp (postage)\n手紙[てがみ] letter\nお手洗[てあら]い toilet; restroom",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "新",
+        "reading_1": "シン",
+        "reading_2": "あたら・しい、\nあら・た",
+        "meaning": "new",
+        "examples": "新[あたら]しい new\n新聞[しんぶん] newspaper",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "日",
+        "reading_1": "ジツ、ニチ",
+        "reading_2": "か、び、ひ",
+        "meaning": "counter for days; day; Japan;\nsun",
+        "examples": "七日[なのか] the seventh day of the month\n土曜日[どようび] Saturday\n日曜日[にちようび] Sunday",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "時",
+        "reading_1": "ジ",
+        "reading_2": "どき、とき",
+        "meaning": "hour; time",
+        "examples": "時々[ときどき] sometimes\n～時間[じかん] period of hours",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "書",
+        "reading_1": "ショ",
+        "reading_2": "か・く",
+        "meaning": "write",
+        "examples": "図書館[としょかん] library\n葉書[はがき] postcard\n辞書[じしょ] dictionary",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "月",
+        "reading_1": "ガツ、ゲツ",
+        "reading_2": "つき",
+        "meaning": "month; moon",
+        "examples": "一月[いちがつ] January\n今月[こんげつ] this month\n先月[せんげつ] last month\n月曜日[げつようび] Monday\n毎月[まいつき] every month",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "木",
+        "reading_1": "ボク、モク",
+        "reading_2": "き",
+        "meaning": "tree; wood",
+        "examples": "木曜日[もくようび] Thursday",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "本",
+        "reading_1": "ホン",
+        "reading_2": "もと",
+        "meaning": "book; counter for long cylindrical\nthings; origin; real; true",
+        "examples": "本当[ほんとう] truth; reality; actuality\n本棚[ほんだな] bookshelvese\n～本[ほん] counter for cylidrical objects",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "来",
+        "reading_1": "ライ",
+        "reading_2": "く・る",
+        "meaning": "become; cause; come; due; next",
+        "examples": "来[く]る to come; to approach\n来月[らいげつ] next month\n来週[らいしゅう] next week",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "東",
+        "reading_1": "トウ",
+        "reading_2": "ひがし",
+        "meaning": "east",
+        "examples": "東[ひがし] east",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "校",
+        "reading_1": "コウ",
+        "reading_2": "",
+        "meaning": "correction; exam; printing; proof;\nschool",
+        "examples": "学校[がっこう] school",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "母",
+        "reading_1": "ボ",
+        "reading_2": "はは",
+        "meaning": "mother",
+        "examples": "お母[かあ]さん mother",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "毎",
+        "reading_1": "マイ",
+        "reading_2": "",
+        "meaning": "every",
+        "examples": "毎年[まいとし] every year; annually\n毎日[まいにち] every day\n毎晩[まいばん] every night",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "気",
+        "reading_1": "キ、ケ",
+        "reading_2": "",
+        "meaning": "air; atmosphere; mind; mood;\nspirit",
+        "examples": "元気[げんき] healthy; well; lively\n天気[てんき] weather\n病気[びょうき] illness; disease",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "水",
+        "reading_1": "スイ",
+        "reading_2": "みず",
+        "meaning": "water",
+        "examples": "水曜日[すいようび] Wednesday",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "火",
+        "reading_1": "カ",
+        "reading_2": "ひ、び",
+        "meaning": "fire",
+        "examples": "火曜日[かようび] Tuesday",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "父",
+        "reading_1": "フ",
+        "reading_2": "ちち",
+        "meaning": "father",
+        "examples": "お父[とう]さん father",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "生",
+        "reading_1": "ショウ、セイ",
+        "reading_2": "うま・れる、う\n・む、い・かす\n、い・きる、い\n・ける、なま",
+        "meaning": "birth; genuine; life",
+        "examples": "先生[せんせい] teacher; doctor\n生[う]まれる to be born\n生徒[せいと] student\n留学生[りゅうがくせい] exchange student\n誕生[たんじょう]日[び] birthday",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "男",
+        "reading_1": "ダン",
+        "reading_2": "おとこ",
+        "meaning": "male",
+        "examples": "男[おとこ]の子[こ] boy",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "白",
+        "reading_1": "ハク",
+        "reading_2": "しろ・い",
+        "meaning": "white",
+        "examples": "白[しろ]い white\n面白[おもしろ]い interesting; fascinating",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "百",
+        "reading_1": "ヒャク、ビャ\nク",
+        "reading_2": "",
+        "meaning": "hundred",
+        "examples": "百[ひゃく] 100",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "目",
+        "reading_1": "モク",
+        "reading_2": "め",
+        "meaning": "eye; favor; insight; look",
+        "examples": "目[め] eye",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "社",
+        "reading_1": "シャ",
+        "reading_2": "やしろ",
+        "meaning": "association; company; firm",
+        "examples": "会社[かいしゃ] company",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "空",
+        "reading_1": "クウ",
+        "reading_2": "そら、あ・く、\nあ・ける",
+        "meaning": "empty; sky; vacant; vacuum;\nvoid",
+        "examples": "空[そら] sky",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "立",
+        "reading_1": "リツ",
+        "reading_2": "た・つ、た・て\nる",
+        "meaning": "stand up; erect; rise; set up",
+        "examples": "立[た]つ to stand; to rise\n立派[りっぱ] splendid; fine",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "耳",
+        "reading_1": "ジ",
+        "reading_2": "みみ",
+        "meaning": "ear",
+        "examples": "耳[みみ] ear",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "聞",
+        "reading_1": "ブン",
+        "reading_2": "き・く",
+        "meaning": "ask; hear; listen",
+        "examples": "聞[き]く to hear; to listen | to ask\n新聞[しんぶん] newspaper",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "花",
+        "reading_1": "カ",
+        "reading_2": "はな",
+        "meaning": "flower",
+        "examples": "花瓶[かびん] (flower) vase",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "行",
+        "reading_1": "ギョウ、コウ",
+        "reading_2": "い・く、おこな\n・う、ゆ・く",
+        "meaning": "go; act; carry out; line; row",
+        "examples": "行[い]く to go; to head (towards)\n旅行[りょこう] trip\n銀行[ぎんこう] bank\n飛行機[ひこうき] airplane",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "西",
+        "reading_1": "サイ、セイ",
+        "reading_2": "にし",
+        "meaning": "west",
+        "examples": "西[にし] west",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "見",
+        "reading_1": "ケン",
+        "reading_2": "み・る、み・せ\nる",
+        "meaning": "look at; opinion; see; visible",
+        "examples": "見[み]せる to show; to display\n見[み]る to see; to look",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "言",
+        "reading_1": "ゲン、ゴン",
+        "reading_2": "い・う、こと",
+        "meaning": "say; word",
+        "examples": "言[い]う to say; to utter\n言葉[ことば] word; phrase",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "話",
+        "reading_1": "ワ",
+        "reading_2": "はなし、はな・\nす",
+        "meaning": "tale; talk",
+        "examples": "話[はな]す to talk; to speak; to converse\n電話[でんわ] phone call | telephone (device)",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "語",
+        "reading_1": "ゴ",
+        "reading_2": "かた・る",
+        "meaning": "language; speech; word",
+        "examples": "英語[えいご] English",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "読",
+        "reading_1": "ドク",
+        "reading_2": "よ・む",
+        "meaning": "read",
+        "examples": "読[よ]む to read",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "買",
+        "reading_1": "バイ",
+        "reading_2": "か・う",
+        "meaning": "buy",
+        "examples": "買[か]う to buy\n買[か]い物[もの] shopping; purchased goods",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "足",
+        "reading_1": "ソク",
+        "reading_2": "あし、た・す、\nた・りる",
+        "meaning": "be sufficient; counter for pairs of\nfootwear; foot; leg",
+        "examples": "足[あし] leg",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "車",
+        "reading_1": "シャ",
+        "reading_2": "くるま",
+        "meaning": "car",
+        "examples": "自動車[じどうしゃ] automobile\n自転車[じてんしゃ] bicycle\n電車[でんしゃ] train",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "週",
+        "reading_1": "シュウ",
+        "reading_2": "",
+        "meaning": "week",
+        "examples": "今週[こんしゅう] this week\n先週[せんしゅう] last week\n来週[らいしゅう] next week\n毎週[まいしゅう] every week\n～週間[しゅうかん] period of weeks",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "道",
+        "reading_1": "トウ、ドウ",
+        "reading_2": "みち",
+        "meaning": "course; district; journey; moral;\nroad-way; street; teachings",
+        "examples": "道[みち] road",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "金",
+        "reading_1": "キン",
+        "reading_2": "かね",
+        "meaning": "gold",
+        "examples": "金曜日[きんようび] Friday",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "長",
+        "reading_1": "チョウ",
+        "reading_2": "なが・い",
+        "meaning": "leader; long; senior; superior",
+        "examples": "長[なが]い long (distance or time)",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "間",
+        "reading_1": "カン、ケン",
+        "reading_2": "あいだ、ま",
+        "meaning": "interval; space",
+        "examples": "時間[じかん] time\n～週間[しゅうかん] period of weeks",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "雨",
+        "reading_1": "ウ",
+        "reading_2": "あめ",
+        "meaning": "rain",
+        "examples": "雨[あめ] rain",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "電",
+        "reading_1": "デン",
+        "reading_2": "",
+        "meaning": "electricity",
+        "examples": "電気[でんき]ストーブ electric heater\n電話[でんわ] phone call | telephone (device)\n電車[でんしゃ] train",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "食",
+        "reading_1": "ショク",
+        "reading_2": "た・べる、く・\nう",
+        "meaning": "eat; food",
+        "examples": "食[た]べる to eat\n食[た]べ物[もの] food\n食堂[しょくどう] cafeteria",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "飲",
+        "reading_1": "イン",
+        "reading_2": "の・む",
+        "meaning": "drink; smoke; take",
+        "examples": "飲[の]む to drink; to swallow; to take (medicine)\n飲[の]み物[もの] drink; beverage",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "駅",
+        "reading_1": "エキ",
+        "reading_2": "",
+        "meaning": "station",
+        "examples": "駅[えき] train",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "高",
+        "reading_1": "コウ",
+        "reading_2": "たか・い、たか\n・まる、たか・\nめる",
+        "meaning": "expensive; high; tall",
+        "examples": "高[たか]い high; tall | expensive\n高校[こうこう] high school",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    },
+    {
+        "japanese": "魚",
+        "reading_1": "ギョ",
+        "reading_2": "さかな",
+        "meaning": "fish",
+        "examples": "魚[さかな] fish",
+        "metadata": {
+            "level": "N5",
+            "category": "kanji"
+        }
+    }
+]
