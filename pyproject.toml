@@ -8,8 +8,7 @@ dependencies = [
     "chromadb>=1.5.9",
     "fastapi>=0.136.1",
     "ollama>=0.6.2",
-    "onnxruntime-gpu>=1.26.0",
-    "pandas>=3.0.2",
-    "pdfplumber>=0.11.9",
+    "pydantic>=2.13.4",
+    "python-dotenv>=1.2.2",
     "uvicorn>=0.46.0",
 ]
