@@ -8,3 +8,9 @@ wheels/
 
 # Virtual environments
 .venv
+.venv314/
+*.pyc
+chroma_db/
+!chroma_db/c8bab65d-52c6-43f1-a8cb-43e8f4e245a8
+!chroma_db/chroma.sqlite3
+!chroma_db/38831cca-e480-443b-ad14-b99c0d02bd61

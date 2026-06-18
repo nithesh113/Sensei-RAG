@@ -1,32 +1,25 @@
 import ollama
 
-from app.prompts.jlpt_prompt import SYSTEM_PROMPT
+MODEL_NAME = "gemma3:4b"
 
 
-MODEL_NAME = "qwen2.5:7b"
+def generate_quiz(system_prompt: str, context: str) -> str:
+    """Send a chat completion to the local Ollama model and return its raw text.
 
-
-
-def generate_quiz(context: str):
+    Temperature/top_p biases are tuned for literal JSON compliance.
+    """
     response = ollama.chat(
         model=MODEL_NAME,
         format="json",
         messages=[
-            {
-                "role": "system",
-                "content": SYSTEM_PROMPT
-            },
-            {
-                "role": "user",
-                "content": context
-            }
+            {"role": "system", "content": system_prompt},
+            {"role": "user", "content": context},
         ],
         options={
-            "temperature": 0.0,  # CRITICAL: 0.0 forces the model to be literal and not "creative"
+            "temperature": 0.0,   # 0.0 -> literal predictability
             "top_p": 0.1,
             "repeat_penalty": 1.1,
-            "num_ctx": 2048
-        }
+            "num_ctx": 2048,
+        },
     )
-
     return response["message"]["content"].strip()

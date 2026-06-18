@@ -8,7 +8,7 @@ from chromadb.utils.embedding_functions import OllamaEmbeddingFunction
 
 embedding_function = OllamaEmbeddingFunction(
     url="http://localhost:11434/api/embeddings",
-    model_name="nomic-embed-text"
+    model_name="bge-m3"
 )
 
 client = chromadb.PersistentClient(path="./chroma_db")
